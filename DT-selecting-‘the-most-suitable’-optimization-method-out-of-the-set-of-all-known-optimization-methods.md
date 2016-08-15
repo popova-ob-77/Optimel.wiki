@@ -60,4 +60,4 @@ In Fig. 14, the suggested DT is block 11. Block 12 is a database of questions id
 
 This theory has been published in the article: _**Olga Popova 1, Dmitry Romanov2, Marina Evseeva 3 ,"A New Approximated To the Natural Intelligence Decision Tree", International Journal Of Engineering And Computer Science(IJECS), https://www.ijecs.in, Volume 5 Issue 8, August 2016, 17555-17561, DOI: 10.18535/ijecs/v5i8.22**_
 
-**Together we can continue to shape the tree adds the following components, which will clarify the subject area - optimization methods.**
+### **Together we can continue to shape the tree adds the following components, which will clarify the subject area - optimization methods.**
