@@ -38,3 +38,24 @@ In the Edit3 reflected all the questions and method for each new solutions. We a
 
 ![](http://i.imgur.com/rFXlCQ8.png)
 
+Questions that are downloaded into a binary  tree of question-answer system, appropriately selected from the block of database dictionaries, which is represented by fields Edit1 and Edit2 (database of questions and database of optimization methods).
+
+![](http://i.imgur.com/tvPmI6Z.png)
+
+Each new question and method of optimization is in their line, which has its own number in the fields Edit1 and Edit2. This allows the program to retrieve information from these fields by line. If you want to add new items to the tree is sufficient to determine the place of adding elements to the tree, to get right numbers for this nodes (nodes without disrupting the sorted tree) and add them by editing the code in the field Edit1 and Edit2.
+
+You need to select a field Edit1 with the mouse. Later in "inspector of events" in the "Properties" select Lines (TStrings). Press the right button in this field with three points. Then appeares  edit box where you can add questions to add to the tree. Example see below.
+
+![](http://i.imgur.com/yVBWCIr.png)
+
+Similar manner the addition is made in field Edit2 of optimization methods.
+
+> _**In determining the properties and description of the solution methods of optimization progress is necessary to use complex formulas to be displayed on the screen to the user. Because of this, makiing the software becomes complicated. Therefore, software authors have simplified formulation the property in question, and their more detailed deciphering with formulas placed in the user guide. It is published here in the wiki.**_
+
+For example, **1360->Is your task - _a task 3_ ?**
+
+You need in the "user guide" in the section "questions" to find question at number 1360.
+
+Same way you can view a description of the method under the number 500 (The method of tangents).
+
+![](http://i.imgur.com/SZ8xV6m.png)
