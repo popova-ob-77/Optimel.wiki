@@ -26,3 +26,15 @@ The program code of button "**Ok**" (ToggleBox2), manage the transition of the t
 
 ![](http://i.imgur.com/GmNFFo1.png)
 
+TogglBox4 button (**Back to the first question**) appears after finish the current search "most appropriate" method of optimization. It helps to go to the root of the question, which start the search anew.
+
+![](http://i.imgur.com/FiDZADC.png)
+
+See the program code for this button below:
+
+![](http://i.imgur.com/u79JpRp.png)
+
+In the Edit3 reflected all the questions and method for each new solutions. We are performed two series of solutions.
+
+![](http://i.imgur.com/rFXlCQ8.png)
+
