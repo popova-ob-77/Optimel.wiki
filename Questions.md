@@ -20,22 +20,22 @@
 
 # **800->**
 
-> На различных этапах поиска нужно иметь дело с реализациями случайных векторов ![](http://i.imgur.com/kynhrhX.png) с различными законами распределения, то есть ![](http://i.imgur.com/piuF9gh.png), где ![](http://i.imgur.com/cZxmyVG.png) зависит от k.
+> At various stages of the research needed deal with the realization of the random vectors ![](http://i.imgur.com/kynhrhX.png) with different laws of distribution, that is, ![](http://i.imgur.com/piuF9gh.png), where ![](http://i.imgur.com/cZxmyVG.png) depends on k.
 
 # **840->**
 
-> Помехи – это случайные ошибки при решении задачи минимизации, которые накладываются на значения функции f(x) в каждой точке x. 
+> Noise - a random error in the solution of the minimization problem, which are superimposed on the values of the function f (x) at each point x. 
 
 # **880->**
 
-> У функции может быть много локальных экстремумов, но какой из них глобальный нужно определить.
+> The function can have a lot of local extrema, but which of them global need to define .
 
 # **920->**
 
-> Так, например, если задача минимизации на параллелепипеде, то  
+> For example, if the task of minimizing on parallelepiped, then  
 ![](http://i.imgur.com/yDGpCoI.png)
 
-> где ![](http://i.imgur.com/vzrQFFb.png) - заданные числа, 
+> where ![](http://i.imgur.com/vzrQFFb.png) - given numbers, 
 ![](http://i.imgur.com/exVqjOc.png), а функция f(x) удовлетворяет условию 
 ![](http://i.imgur.com/Kf6iMjL.png)
 
