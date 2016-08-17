@@ -1,22 +1,22 @@
 # **440->**
 
-> Говорят, что функция f(x) удовлетворяет условию Липшица на отрезке [a,b], если существует постоянная L>0 такая, что ![](http://i.imgur.com/9KIY06g.png), где L - постоянная Липшица функции f(x) на [a,b].
+> It is said that the function f (x) satisfies a Lipschitz condition on the interval [a,b], if there is a constant L> 0 such, that ![](http://i.imgur.com/9KIY06g.png), where L - Lipschitz constant a function f (x) on [a, b].
 
 # **520->**
 
-> В таких случаях дорожат каждым вычислением f(x) - это число n. Поэтому в некоторых задачах n жёстко задано и превышение его недопустимо.
+> In such cases, cherished by each calculating f (x) - is the number n. Therefore, in some problems n rigidly defined and exceeding its unacceptable.
 
 # **600->**
 
-> Условие1 – точность при n=2*k, где ![](http://i.imgur.com/d15wirP.png), была не лучше, чем ![](http://i.imgur.com/Z1y40Cf.png)
+> Condition 1 - precision in n=2*k, where ![](http://i.imgur.com/d15wirP.png), it was no better, than ![](http://i.imgur.com/Z1y40Cf.png)
 
 # **640->**
 
-> Оптимальный метод для семейства функций с заданными ограничениями на метод, функции и постановку задач исследования.
+> Optimal Method for the familyfunctions with given constraints on the method of setting functions and tasks of the study.
 
 # **760->**
 
-> При реализации таких методов на ЭВМ используются датчики (стандартные программы, которые имеются в библиотеках подпрограмм на ЭВМ). Такие датчики помогают генерировать n – мерный случайный вектор ![](http://i.imgur.com/2hwMTpI.png) с заданным законом распределения, который используют для построения последовательности ![](http://i.imgur.com/xJS3Fsm.png) по правилу: ![](http://i.imgur.com/z8YDNPG.png), где ![](http://i.imgur.com/esyxAJV.png) - некоторая положительная величина.
+> In implementing the these methods on a computer used the sensors (standard programs that are available in the libraries of subprograms on the computer). These sensors help to generate the n - dimensional random vector ![](http://i.imgur.com/2hwMTpI.png) with a given distribution law, which is used for constructing a sequence of ![](http://i.imgur.com/xJS3Fsm.png) according to the rule: ![](http://i.imgur.com/z8YDNPG.png), where ![](http://i.imgur.com/esyxAJV.png) - some positive value.
 
 # **800->**
 
