@@ -36,17 +36,17 @@
 ![](http://i.imgur.com/yDGpCoI.png)
 
 > where ![](http://i.imgur.com/vzrQFFb.png) - given numbers, 
-![](http://i.imgur.com/exVqjOc.png), а функция f(x) удовлетворяет условию 
+![](http://i.imgur.com/exVqjOc.png), and the function f (x) satisfies the condition 
 ![](http://i.imgur.com/Kf6iMjL.png)
 
-> где ![](http://i.imgur.com/6dXhoMM.png).
+> where ![](http://i.imgur.com/6dXhoMM.png).
 
-> Когда требуется выполнение условия Липшица от функции или её производной можно поставить одну из норм ![](http://i.imgur.com/aEVBLay.png), например, евклидову норму ![](http://i.imgur.com/C16w51L.png). С помощью таких норм удобно описывать такие множества как параллелепипед, куб.
+> When the implementation of the Lipschitz conditions is required from the function or for its derivative can put one of norms ![](http://i.imgur.com/aEVBLay.png),for example, the Euclidean norm ![](http://i.imgur.com/C16w51L.png). With the help of such norms is convenient to describe such sets as parallelepiped, cube.
 
-> Составленное множество
-![](http://i.imgur.com/KIwjkyV.png) - это куб с центром в x0, с ребром длиной L и параллельными осям координат гранями. 
+> The compiled set
+![](http://i.imgur.com/KIwjkyV.png) - is a cube with center at x0, with an edge of length L and edges parallel to coordinate axes 
 
-> Такими кубами будет покрываться параллелепипед.
+>   A parallelepiped will be covered by these cubes.
 
 # **940->**
 
