@@ -266,3 +266,55 @@
 
 > Приближённое решение задачи, которое соответствует неточным входным данным, может, как угодно сильно отличаться от искомого точного решения при сколь угодно малых погрешностях входных данных.
 
+# **2600->**
+
+> ![](http://i.imgur.com/HohdM13.png)
+
+# **2640->**
+
+> Conditions1:
+![](http://i.imgur.com/Ctpk9q5.png)
+
+# **2680->**
+
+> _**Задача первого типа:**_ 
+![](http://i.imgur.com/uvvbLKZ.png)
+![](http://i.imgur.com/WJ7apRC.png)
+where the value is searched ![](http://i.imgur.com/PUHLuf9.png)
+Multiple (2) a non-empty,U0 it is known, and instead functions
+![](http://i.imgur.com/zmoJHl5.png)
+known their approximations, satisfying the conditions
+![](http://i.imgur.com/466eyEQ.png)
+Методы для решения задач первого типа [445, 501, 507, 697, 817]. Неустойчивость по функции.
+
+> _**Задача второго типа:**_
+![](http://i.imgur.com/QwPQvAY.png)
+There is searched value close to
+![](http://i.imgur.com/0R3joyX.png)
+close in the metric U to the set
+![](http://i.imgur.com/JlBBvIK.png)
+It is assumed that
+![](http://i.imgur.com/0PUAVzV.png)
+Instability in the argument.
+
+# **2760->**
+
+> _**Properties 1:**_ ![](http://i.imgur.com/WlNZEg2.png)
+there is a stabilizer in the desired metric and makes conditions:
+![](http://i.imgur.com/wnEepvt.png)
+scalar parameter error.
+When selecting the stabilizer ![](http://i.imgur.com/tnrJHDD.png) it is necessary to verify ownership of at least one solution ![](http://i.imgur.com/c4eSKIi.png) of the initial problem the field of determining ![](http://i.imgur.com/Lsj6ShT.png).
+
+> There ![](http://i.imgur.com/r9a82s4.png) means that the solution ![](http://i.imgur.com/c4eSKIi.png) has additional properties of "smoothness" (continuity, Holder continuity, availability of derivatives and etc.).
+
+# **2800->**
+
+> ![](http://i.imgur.com/cvLaPzb.png)
+
+# **2840->**
+
+> Data 2 - when it is known evaluation values stabilizer on any element:
+![](http://i.imgur.com/aXHRkag.png)
+stabilizer of the original problem in the metric of M; set ![](http://i.imgur.com/0x2Mxy2.png)
+non-empty.
+
