@@ -1,14 +1,16 @@
 # **200->**
 
-> _**Methods for solving multicriterial problems.**_ Методы для решения многокритериальных задач – это когда целевых функций несколько, их аргументы связанны между собой и нужно найти какой-то оптимум по этим критериям. Оптимум в многокритериальных задачах вводится на принципиально новой основе, где существует компромисс между противоречивыми критериями, которые создают конфликты (антагонистический, коалиционный, иерархический и тому подобное).
+> _**Methods for solving multicriterial problems.**_ 
+Methods for solving multiobjective tasks - this is when multiple objective functions, their arguments are connected to each other and need to find some kind of optimum by these criteria. The optimum in multicriteria problems is introduced on a new basis, where there is a compromise between conflicting criteria that create conflicts (antagonistic, the coalition, the hierarchical and etc.).
 
-> Сегодня известны следующие принципы оптимальности в многокритериальных задачах (оптимальность по Парето, по Нэшу и так далее). Методы решения многокритериальных задач относятся к теории исследования операций, теории игр, теории принятия решений, теории и методов равновесного программирования
+> Today, the following are known optimality principles in multicriterial problems (Pareto optimality, Nash and so on). Methods for solving multiobjective problems related to the theory of operations research, game theory, decision theory, equilibrium theory and programming methods.
 
-> Теория и методы решения многокритериальных задач переживают пору становления и будут бурно развиваться.
+> The theory and methods of solution of multicriteria tasks are experiencing a time of formation and will develop rapidly.
 
 # **420->**
 
-> _**The classic method.**_ Используется, если f(x) кусочно-непрерывна и кусочно-гладка на [a,b].То есть можно достаточно просто выявить все подозрительные точки на экстремум и применить разработанный алгоритм отбора экстремальных точек.
+> _**The classic method.**_ 
+Used if f (x) is piecewise continuous and piecewise smooth on [a, b] .That is, you can simply identify all suspicious point on the extremum and apply selection algorithm developed extreme points.
 
 # **460->**
 
@@ -314,7 +316,7 @@
 # **2820->**
 
 > _**Minimal residual method.**_ The problem solved approximated:
-![](http://i.imgur.com/gJQPGlh.png)
+![](http://i.imgur.com/gb1OMd1.png)
 
 # **2860->**
 
