@@ -288,3 +288,39 @@
 > _**Use the penalty functions.**_ 
 ![](http://i.imgur.com/nkNlFZ0.png)
 
+# **2620->**
+
+> _**A regularization method is based on expansion of sets.**_ 
+![](http://i.imgur.com/ezWDv37.png)
+![](http://i.imgur.com/jhh8oYE.png)
+
+# **2660->**
+
+> _**A regularization method.**_ Составляется вспомогательная задача: 
+![](http://i.imgur.com/ytEaV43.png)
+
+# **2700->**
+
+> _**One of the principal methods of regularization, modified at the expanded set.**_ Один из основных методов регуляризации: стабилизации [1, c. 663-665], невязки [1, c. 666-667] или квазирешений [1, c. 667-669]. Метод выбирается, так же как и для обычных нерегуляризованных задач, учитывая априорную информацию об исходной задаче.
+
+# **2740->**
+
+> _**The one of the main optimization methods, wich was subjected to regularization.**_ Один из основных методов оптимизации: метод проекции градиента [1, c. 670-678], метод условного градиента [1, c. 678-684], проксимальный метод [1, c. 685-690], метод Ньютона [1, c. 690-697], непрерывный метод проекции градиента [1, c. 697-703]. Другие варианты регуляризованных методов можно посмотреть в [62-64, 147, 149-153, 155-159, 168, 171-174, 176-178, 185, 389, 522, 537].
+
+# **2780->**
+
+> _**The stabilization method.**_ This method is designed AN Tikhonov. It also called the method of stabilizing functionals.
+
+# **2820->**
+
+> _**Minimal residual method.**_ The problem solved approximated:
+![](http://i.imgur.com/gJQPGlh.png)
+
+# **2860->**
+
+> _**The method of quasi-solutions.**_ It is necessary to solve the problem:
+![](http://i.imgur.com/RsrtYKK.png)
+
+# **2900->**
+
+> _**The dynamic regularization method.**_ Theory and methods of inverse problems [17]. 
