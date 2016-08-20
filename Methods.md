@@ -54,64 +54,64 @@ Used if f (x) is piecewise continuous and piecewise smooth on [a, b] .That is, y
 
 > ![](http://i.imgur.com/mkYCbnB.png) - error of the solution of the problem of minimizing for the function ![](http://i.imgur.com/HhZfkRy.png) using the method ![](http://i.imgur.com/KFPnLAL.png).
 
-> It is possible to consider method ![](http://i.imgur.com/KT12sBE.png) better method, then the method ![](http://i.imgur.com/zSTeNip.png), if p1 error of the method, even for the most "bad" (for p1) functions from Q будет меньше погрешности метода p2 для «плохих» (для p2) функций из Q. Поэтому вводят величину ![](http://i.imgur.com/da7TSql.png) - погрешность метода p при минимизации самой «плохой» (для p) функции из Q.
+> It is possible to consider method ![](http://i.imgur.com/KT12sBE.png) better method, then the method ![](http://i.imgur.com/zSTeNip.png), if p1 error of the method, even for the most "bad" (for p1) functions from Q will be less error of the method p2 for the "bad" (for p2) functions from Q.
 
-> Тогда имеет место определение: величину ![](http://i.imgur.com/ryTrogM.png) назовём гарантированной точностью метода ![](http://i.imgur.com/onw4lNG.png) на классе функций Q. Скажем, что метод ![](http://i.imgur.com/vLWJiQ1.png) лучше метода ![](http://i.imgur.com/0FxdgPb.png) на классе Q, если ![](http://i.imgur.com/A1oZCcG.png). Метод ![](http://i.imgur.com/dGzuaNn.png) назовём оптимальным методом на классе Q, если ![](http://i.imgur.com/ys2t2on.png), а величину ![](http://i.imgur.com/IJcSe2N.png) - наилучшей гарантированной точностью методов P на классе Q.
+> Therefore, is introduced the magnitude ![](http://i.imgur.com/da7TSql.png) - error of the method p in minimizing the most "bad" (for p) function of the Q.
 
-> Если для некоторого метода ![](http://i.imgur.com/uGdanou.png) выполняется неравенство ![](http://i.imgur.com/r1u0czV.png), то метод ![](http://i.imgur.com/KwehH3J.png) назовём ![](http://i.imgur.com/yv52XEV.png) - оптимальным на классе Q.
+> Then there is a definition: the magnitude ![](http://i.imgur.com/ryTrogM.png) let's call the guaranteed accuracy of the method ![](http://i.imgur.com/onw4lNG.png) class functions on Q. Let us say that method of ![](http://i.imgur.com/vLWJiQ1.png) better then method ![](http://i.imgur.com/0FxdgPb.png) on the class Q, if ![](http://i.imgur.com/A1oZCcG.png). Method ![](http://i.imgur.com/dGzuaNn.png) let's call the optimal method on the class Q, if ![](http://i.imgur.com/ys2t2on.png), and value ![](http://i.imgur.com/IJcSe2N.png) - the best guaranteed accuracy of methods P in the class Q.
 
-> Оптимальные и ![](http://i.imgur.com/yv52XEV.png) - оптимальные методы, их построение для различных множеств методов P, классов функций Q и постановок задач оптимизации, и другие подходы к выбору оптимального метода смотри в литературе.
+> If for the some method ![](http://i.imgur.com/uGdanou.png) the following inequality ![](http://i.imgur.com/r1u0czV.png), then the method ![](http://i.imgur.com/KwehH3J.png) let's call ![](http://i.imgur.com/yv52XEV.png) - the optimal in the class Q.
+
+> Optimal and ![](http://i.imgur.com/yv52XEV.png) - optimal methods, their construction for different sets of the methods P, classes of functions Q and performances of optimization problems, and other approaches to the selection of the optimal method, see in literature.
 
 # **700->**
 
-> _**Method of difference approximations.**_ Использовать вместо производных их разностные аппроксимации в методах, где расчёт функций минимизации трудоёмок. За счёт аппроксимации расчёт функции значительно упрощается.
+> _**Method of difference approximations.**_ Used instead of the derivatives their difference approximations in the methods where the calculation of functions minimization laborious. Due to the approximation the calculation of the function is greatly simplified.
 
-> Полученные модификации можно использовать для вычисления значений функций в подходяще выбранных точках.
+> The obtained modifications can be used to calculate the values of the functions in points is suitably chosen.
 
 # **780->**
 
-> _**A random search method without training.**_ Используют несколько вариантов данного метода, если ищется минимум функции f(x) на множестве ![](http://i.imgur.com/P8MheJp.png), предполагая, что k – ое приближение ![](http://i.imgur.com/9ylGKcz.png), уже известно:
-1)	Алгоритм с возвратом при неудачном шаге.
-2)	Алгоритм наилучшей пробы. 
+> _**A random search method without training.**_ Is used several variants of this method, if looking for a minimum of f (x) on the set ![](http://i.imgur.com/P8MheJp.png), assuming, that n approximation ![](http://i.imgur.com/9ylGKcz.png), it is already known
+1)	Algorithm with return at unsuccessful step.
+2)	Algorithm of the best sample. 
 
 # **820->**
 
-> _**Random search with training.**_ Имеются следующие алгоритмы:
-1)	Алгоритм покоординатного обучения.
-2)	Алгоритм непрерывного самообучения. 
+> _**Random search with training.**_ There are the following algorithms:
+1) The algorithm coordinatewise learning.
+2) The algorithm of continuous itself-learning.
 
 # **900->**
 
-> _**Other methods of searching for a global minimum.**_ Читай о других методах поиска глобального минимума в литературе [286, 509]. 
+> _**Other methods of searching for a global minimum.**_ Read about other ways to find a global minimum in the literature [286, 509]. 
 
 # **940->**
 
-> _**The method of coating in multidimensional problems.**_ Модификации данного метода покрытий на классе функций
+> _**The method of coating in multidimensional problems.**_ Modifications of this method of coatings on a class of functions
 ![](http://i.imgur.com/Ra8xOVk.png),
- обобщения на более сложные области, чем параллелепипед, на многокритериальные задачи смотри в литературе [286].
+ generalization to more complex area, than a parallelepiped, on the multi-criteria problems see in the literature [286].
 
 # **980->**
 
-> _**The method of feasible directions.**_ На каждой итерации определяется возможное направление убы-вания функции, по которому осуществляется спуск с положительным шагом.
-На этой идее так же основаны градиентные методы.
+> _**The method of feasible directions.**_ On each iteration is determined by the possible direction of decrease the function , along which happening the descent from a positive step.
+On this idea the gradient methods also based.
 
-> Так, если ![](http://i.imgur.com/76wmHtw.png), то возможное направление убывания – это антиградиент ![](http://i.imgur.com/a687N01.png). Если задача более сложная, то необходимо использовать проекцию точки на исходное множество X (для методов проекции градиента и субградиента) или решать задачу минимизации линейной функции на множестве X (метод условного градиента).
+> So, if ![](http://i.imgur.com/76wmHtw.png), then possible direction of decreasing - this is antigradient ![](http://i.imgur.com/a687N01.png). If the task is more complicated, then is necessary to use  projection of the original point the set X (for the methods of gradient projection and subgradient) or solve the problem of minimizing a linear function on the set X (the method of conditional gradient).
 
-> Чтобы метод возможных направлений был более эффективен, чем градиентные методы, в нём необходимо использовать способы выбора возможных направлений убывания более простые и достаточно удобные для реализации на ЭВМ, чем градиентные методы.
-Один из самых простых способов – это выделение вспомогательной задачи из начальной оптимизации. Вспомогательная задача представляется как задача линейного программирования, к которой можно применить соответствующие методы.
-Более подробно о способах нормировки этого метода, о сходимости разных вариантов данного метода и его аспектах смотри в литературе [319].
+> To the method of feasible directions was more effective than the gradient methods, it is necessary to use methods of choosing the possible directions of decreasing more simple and fairly convenient for implementation on a computer than the gradient methods. [319].
 
 # **1020->**
 
-> _**linearization method.**_ Необходимо учесть следующее.
-Если X0 - это многогранное множество, то решаемая задача относится к задаче квадратичного программирования.
-Если Xk - это ограниченное множество, то для решения задачи линеаризации ![](http://i.imgur.com/YZfqvb0.png) используется метод условного градиента.
-Если в исходной задаче ![](http://i.imgur.com/0yCEMbR.png) отсутствуют, то есть m=0, и ![](http://i.imgur.com/cKiKl2J.png), то метод линеаризации превращается в метод проекции градиента.
-Разные варианты метода линеаризации описаны и исследованы в литературе [24].
+> _**linearization method.**_ It is necessary to note the following.
+If X0 - a multifaceted set, then the solving problem relates to the problem of quadratic programming.
+If Xk - this is a bounded set, then for solving the problem of linearization ![](http://i.imgur.com/YZfqvb0.png) is used the method of conditional gradient.
+If in the original problem ![](http://i.imgur.com/0yCEMbR.png) are absent, ie m=0, and ![](http://i.imgur.com/cKiKl2J.png), then linearization method turns into a gradient projection method.
+Different variants of the method of linearization are described and analyzed in the literature [24].
 
 # **1060->**
 
-> _**Proximal method.**_ Наличие слагаемого ![](http://i.imgur.com/qoRRhg5.png) в минимизируемой функции, которая преобразована через проксимальный оператор, обеспечивает разрешимость задачи, улучшает сходимость, устойчивость к погрешностям этого метода. Различные варианты проксимального метода и вычислительные особенности смотри в литературе [25].
+> _**Proximal method.**_ The presence addend ![](http://i.imgur.com/qoRRhg5.png) in the function to be minimized, which is transformed through the proximal operator, provides the solvability of the problem, improves convergence, stability of this method towards errors. Various embodiments of the proximal method and computational features, see the literature [25].
 
 # **1100->**
 
