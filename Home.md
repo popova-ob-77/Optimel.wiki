@@ -5,9 +5,9 @@ We prepare first version of our software, wich can help you to automat the proce
 
 ## [**Introduction**](https://github.com/popova-ob-77/Optimel/wiki/Introduction)
 
-## [**Theory**](https://github.com/popova-ob-77/Optimel/wiki/Theory)
-
 ## [**DT selecting ‘the most suitable’ optimization method out of the set of all known optimization methods**](https://github.com/popova-ob-77/Optimel/wiki/DT-selecting-%E2%80%98the-most-suitable%E2%80%99-optimization-method-out-of-the-set-of-all-known-optimization-methods)
+
+## [**Theory**](https://github.com/popova-ob-77/Optimel/wiki/Theory)
 
 ## [**Optimel**](https://github.com/popova-ob-77/Optimel/wiki/Optimel)
 
