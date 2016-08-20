@@ -14,35 +14,47 @@ Used if f (x) is piecewise continuous and piecewise smooth on [a, b] .That is, y
 
 # **460->**
 
-> _**The method of polygonal lines.**_ Используется для получения глобального минимума не обязательно унимодальной f(x). На [a,b] могут присутствовать много точек локального экстремума. Сходится при любом выборе начальной точке  .
+> _**The method of polygonal lines.**_ Is used  for obtaining the global minimum  for not necessarily unimodaly f (x). At [a, b] can be present a lot of local extreme points. Converges for any choice of the initial point.
 
-> Недостаток метода: с увеличением числа шагов n растёт требуемый объём памяти ЭВМ для хранения координат вершин ломаной. Использование завышенной оценки для L ухудшает скорость сходимости метода и приводит к большому числу вычислений значений минимизируемой функции. Если использовать заниженную оценку для L, то это приведёт к неправильному определению приближения минимального значения.
+> The disadvantage: with increasing the number of steps n increases the required scope the computer memory for storing coordinates of vertices of the polygonal line. Using over estimation for L decreases the speed of convergence of the method and brings to a large number of calculations of values function, which is ought to be minimized. If you use a lower estimate for L, then it will lead to the wrong determination of the minimum value of approximation.
 
 # **500->**
 
-> _**The method of tangents.**_ Если f'(x) вычисляется проще, чем f(x), то выгоднее применять метод деления отрезка пополам для гладких выпуклых функций.
+> _**The method of tangents.**_ If f '(x) is calculated simpler than f (x), it is more profitable to use the method of  bisection segment for smooth convex functions.
 
 # **540->**
 
-> _**The golden section method.**_ При реализации на ЭВМ без должной модификации не применим, так как точность его снижается из-за закрадывающейся ошибки при реализации золотого сечения, где присутствует ![](http://i.imgur.com/ghzuuab.png)
+> _**The golden section method.**_ When implemented on a computer can not be applied without the necessary modification, as its accuracy is reduced due to error in the implementation of the golden section, where there is
+
+> ![](http://i.imgur.com/ghzuuab.png)
 
 # **580->**
 
-> _**The method of coverings.**_ Предъявляет заниженные требования к объёму требуемой памяти и более удобен для реализации на ЭВМ.
+> _**The method of coverings.**_ This method have a low requirements for volume memory and is more convenient for implementation on a computer.
 
->Используются для решения задач типа: ![](http://i.imgur.com/1sYG6Pq.png) где  ![](http://i.imgur.com/14O8zh6.png) – заданная точность.
+>Used to solve problems such as: 
 
-> В каждом из этих элементов строится некоторая система отрезков покрывающих заданный отрезок [a,b] и вычисляются значения функции в подходящим образом выбранных точках этих отрезков:
+> ![](http://i.imgur.com/1sYG6Pq.png) where  ![](http://i.imgur.com/14O8zh6.png) – given accuracy.
 
-> Если все точки ![](http://i.imgur.com/EMfGJGX.png) задаются все одновременно до начала вычислений f(x), то используется пассивный метод – метод равномерного перебора; если выбор точки xi при каждом i>2 производится с учётом вычислений значений функции в предыдущих точках ![](http://i.imgur.com/6Bt3zcT.png), то задачу можно решить за меньшее число вычислений значений функции, используя последовательный метод – метод последовательного перебора.
+> In each of these elements is constructed a system of segments covering defined segment [a, b] and calculated values of the function in a suitably selected points of these segments:
+
+> If all points ![](http://i.imgur.com/EMfGJGX.png) are given all at once before the start of the calculation f(x), is used a passive method - uniform enumeration method; if the choice of the point xi for each i> 2 is made in view of the calculation of function values in previous points ![](http://i.imgur.com/6Bt3zcT.png), then problem can be solved at a smaller number of the calculation the function values using a consistent method - the method of successive sorting.
 
 # **620->**
 
-> _**The line segment division method in half.**_ Данный метод не требует вычислений f'(x). При решении задач с унимодальной f(x) точность метода ![](http://i.imgur.com/1qu84cM.png), а при не унимодальной f(x) хуже и нет гарантии, что решение будет достаточно хорошим приближением к глобальному минимуму.
+> _**The line segment division method in half.**_ This method does not require the calculation f '(x). In solving problems with unimodal f (x) accuracy of the method
+
+> ![](http://i.imgur.com/1qu84cM.png),
+
+> and if not unimodal f (x) is worse and there is no guarantee that the decision will be a sufficiently good approximation to the global minimum.
 
 # **660->**
 
-> _**Optimal methods.**_ Если задан некоторый класс функций Q, из которого взята одна из постановок задач минимизации, указано множество методов P, которые могут решить поставленную задачу минимизации, то ![](http://i.imgur.com/mkYCbnB.png) - погрешность решения рассматриваемой задачи минимизации для функции ![](http://i.imgur.com/HhZfkRy.png) с помощью метода ![](http://i.imgur.com/KFPnLAL.png). Имеет место считать метод ![](http://i.imgur.com/KT12sBE.png) лучше метода ![](http://i.imgur.com/zSTeNip.png), если погрешность метода p1 даже для самых «плохих» (для p1) функций из Q будет меньше погрешности метода p2 для «плохих» (для p2) функций из Q. Поэтому вводят величину ![](http://i.imgur.com/da7TSql.png) - погрешность метода p при минимизации самой «плохой» (для p) функции из Q.
+> _**Optimal methods.**_ If specified a certain class of functions of the Q, of which is taken one of the statements of minimization problems, given a variety of methods P, which can solve the minimization problem, then
+
+> ![](http://i.imgur.com/mkYCbnB.png) - error of the solution of the problem of minimizing for the function ![](http://i.imgur.com/HhZfkRy.png) using the method ![](http://i.imgur.com/KFPnLAL.png).
+
+> It is possible to consider method ![](http://i.imgur.com/KT12sBE.png) better method, then the method ![](http://i.imgur.com/zSTeNip.png), if p1 error of the method, even for the most "bad" (for p1) functions from Q будет меньше погрешности метода p2 для «плохих» (для p2) функций из Q. Поэтому вводят величину ![](http://i.imgur.com/da7TSql.png) - погрешность метода p при минимизации самой «плохой» (для p) функции из Q.
 
 > Тогда имеет место определение: величину ![](http://i.imgur.com/ryTrogM.png) назовём гарантированной точностью метода ![](http://i.imgur.com/onw4lNG.png) на классе функций Q. Скажем, что метод ![](http://i.imgur.com/vLWJiQ1.png) лучше метода ![](http://i.imgur.com/0FxdgPb.png) на классе Q, если ![](http://i.imgur.com/A1oZCcG.png). Метод ![](http://i.imgur.com/dGzuaNn.png) назовём оптимальным методом на классе Q, если ![](http://i.imgur.com/ys2t2on.png), а величину ![](http://i.imgur.com/IJcSe2N.png) - наилучшей гарантированной точностью методов P на классе Q.
 
