@@ -114,49 +114,61 @@ If ![](http://i.imgur.com/ES5Jkja.png) then the minimization problem is reduced 
 
 # **1240->**
 
-> Задача минимизации заменяется вспомогательными функциями и конструкциями, чтобы произвести минимизацию с новой целевой функцией.
-В противном случае вместо задачи минимизации решаются другие задачи поиска.
+> The minimization problem is replaced with auxiliary functions and designs to produce a minimization of with a new objective function.
+Otherwise, instead of the minimization problem solved other search tasks.
 
 # **1280->**
 
-> Необходимо решить задачу минимизации последовательности задач ![](http://i.imgur.com/3Ko5h5k.png), обладающих какими-либо дополнительными свойствами.
+> It is necessary to solve the problem of minimizing the task sequences ![](http://i.imgur.com/3Ko5h5k.png), have any additional properties.
 
-> Примером может быть выстраиваемая последовательность ![](http://i.imgur.com/WbQG0IK.png) каждый член которой принадлежит множеству X, но находится вне некоторого заданного «запрещённого» подмножества ![](http://i.imgur.com/DpclTnx.png).
+> An example would be being built a sequence ![](http://i.imgur.com/WbQG0IK.png) each member of which belongs to the set X, but is outside of a certain given "forbidden" a subset ![](http://i.imgur.com/DpclTnx.png).
 
-> В качестве «запрещённого» множества ![](http://i.imgur.com/PPhADS6.png) может быть и граница ![](http://i.imgur.com/l2XZjxD.png) множества x, и какая-либо часть границы.
+> As a "forbidden" the set ![](http://i.imgur.com/PPhADS6.png) can be and the border ![](http://i.imgur.com/l2XZjxD.png) set x and any part of the border.
 
-1360->
+# **1360->**
 
-> Задача3 – это задача оптимизации ![](http://i.imgur.com/WBwEFYE.png), где x не обязательно совпадает со всем пространством ![](http://i.imgur.com/7uLMHli.png).
+> The task 3 - is the problem of optimization 
+
+> ![](http://i.imgur.com/WBwEFYE.png), 
+
+> where x does not necessarily coincide with the whole space ![](http://i.imgur.com/7uLMHli.png).
 
 # **1400->**
 
-> Задача2 – это задача оптимизации ![](http://i.imgur.com/jqD4mjF.png), где возможен и такой случай ![](http://i.imgur.com/Ld55MDp.png), а так же возможна хорошая реализация на ЭВМ.
+> The task 2 - is the problem of optimization
 
-1440->
+> ![](http://i.imgur.com/jqD4mjF.png), where possible, and a case ![](http://i.imgur.com/Ld55MDp.png), 
+and it can be a good implementation on a computer.
 
-> Задача1 – это задача оптимизации ![](http://i.imgur.com/DssEKtS.png) - это выпуклое замкнутое ограниченное множество из ![](http://i.imgur.com/SwWq1gb.png).
+# **1440->**
+
+> The task 1 - is the problem of optimization
+ 
+> ![](http://i.imgur.com/DssEKtS.png) - it is a convex closed bounded set from
+
+> ![](http://i.imgur.com/SwWq1gb.png).
 
 # **1560->**
 
-> Иногда первоначальный вариант задачи не имеет смысла решать слишком точно. Поэтому выбираются более простые методы, с небольшой затратой машинного времени. Это даст, конечно, грубые предварительные результаты, которые нужно проанализировать вместе с заказчиком. При таком упрощённом анализе выявляются ограничения, которые нужно учесть, и которые ранее казались не существенными. А так же определяются действительно не существенные ограничения, которые можно опустить.
+> Sometimes the initial version of the problem does not make sense to solve too sure. Therefore choose a more simple methods, with little outlay computer time. This will, of course, rough preliminary results that need to be analyzed together with the customer. With this simplified analysis identifies limitations that must be considered, and that previously seemed not essential. And also determined not really significant limitations, which can be omitted.
 
-1600->
+# **1600->**
 
-> Пакет минимизации состоит из библиотеки программ, включающей достаточно много методов минимизации, а так же управляющих и вспомогательных программ. Пакет может работать в двух режимах. В диалоговом режиме учёный получает сведения о текущих результатах, оперативно вмешивается в процесс решения оптимизационной задачи, переходит от одного метода оптимизации к другому, изменяет параметры методов и программ. Правда диалоговый режим работы с пакетом минимизации предполагает наличие опыта и интуиции у исследователя, а так же высокие профессиональные знания в области методов решения экстремальных задач. Если исследователь в этом не компетентен, то приходится положиться на возможно субъективный выбор пакета оптимизации, работающего в автоматическом режиме. По заложенному алгоритму в управляющую программу происходит наиболее подходящий выбор последовательности используемых методов, их параметров в зависимости от типа решаемой задачи.
+> 
+minimizing package consists of software libraries, including a lot of minimization methods, as well as managers and support programs. The package can be operated in two modes. In interactive mode scientist receives information about the current results, promptly intervene in the process of solving the optimization problem, moving from one method to another optimization, change the parameters of the methods and programs. True interactive mode with the package requires a minimization of the experience and intuition of the researcher, as well as a high professional expertise in solving problems of extreme methods. If the researcher is not competent in this, we have to rely on the subjective choice of possible optimization package, operating in automatic mode. According to the preset algorithm in the control program is most suitable choice of the sequence of the methods, their parameters, depending on the type of problem being solved.
 
 # **1640->**
 
-> Такие задачи содержат большое число переменных и их невозможно решить на ЭВМ обычными методами оптимизации.
+> Such problems include a large number of variables and can not be resolved by conventional methods optimization by computer.
 
 # **1680->**
 
-> Если решить их, то можно получить приближённое решение исходной задачи.
+> If you solve them, you can get an approximate solution of the initial problem.
 
 # **1840->**
 
-> Для решения задач большого размера (большая сложная система) используются методы линейного программирования.
-Примеры прикладных задач, которые можно решить методами линейного программирования:
+> In order to solve large problems (large complex system) used methods of linear programming.
+Examples application tasks that can be solved by methods of linear programming:
 
 > Задача оптимального планирования производства. Предприятие изготавливает n видов продукции из s видов сырья. На изготовление одной единицы продукции j-ого вида нужно aij единицы сырья i-го вида. Предприятие получает сj единиц прибыли, на каждой единице продукции j-го вида. Определить сколько единиц x1,x2, …, xn каждого вида продукции нужно изготовить предприятию, чтобы обеспечить себе максимальную прибыль.
 
