@@ -217,11 +217,16 @@ Must either simplify the problem, either apply the decomposition, or to invent a
 2020->
 
 > Method of dynamical programming. The optimal control problem (1) - (4) is replaced by the discrete optimal control problem. For an approximate solution of this problem use the scheme of Bellman:
-![](http://i.imgur.com/2XghwnT.png)
-For more accurate solution of and large variants of selection ways approximation of the problem (1) - (4), use the scheme of Moses:
-![](http://i.imgur.com/fLd8ZDM.png)
-By means of dynamic programming, the original problem (5) - (8) or (38) - (40), or (9) - (12), is reduced to a sequence of auxiliary and simpler tasks function minimization smaller number of variables to determine ![](http://i.imgur.com/KZj6oz9.png)
-![](http://i.imgur.com/IguGfkQ.png)
+
+> ![](http://i.imgur.com/2XghwnT.png)
+
+> For more accurate solution of and large variants of selection ways approximation of the problem (1) - (4), use the scheme of Moses:
+
+> ![](http://i.imgur.com/fLd8ZDM.png)
+
+> By means of dynamic programming, the original problem (5) - (8) or (38) - (40), or (9) - (12), is reduced to a sequence of auxiliary and simpler tasks function minimization smaller number of variables to determine ![](http://i.imgur.com/KZj6oz9.png)
+
+> ![](http://i.imgur.com/IguGfkQ.png)
 
 > If these auxiliary objects are solved with sufficient accuracy, then in the original problem the global minimum of the function will be found with high accuracy.
 
@@ -230,16 +235,20 @@ By means of dynamic programming, the original problem (5) - (8) or (38) - (40), 
 # **2060->**
 
 > _**Newton's method.**_ It is used to solve the problems of the type:
-![](http://i.imgur.com/lfNoHeG.png)
+
+> ![](http://i.imgur.com/lfNoHeG.png)
 
 # **2100->**
 
-> _**Method of feasible directions.**_ ![](http://i.imgur.com/mELcoOH.png)
+> _**Method of feasible directions.**_ 
+
+> ![](http://i.imgur.com/mELcoOH.png)
 
 # **2140->**
 
 > _**The method of penalty functions.**_ An example of the penalty function of a set
-![](http://i.imgur.com/Hkmw6JA.png)
+
+> ![](http://i.imgur.com/Hkmw6JA.png)
 
 # **2180->**
 
@@ -248,26 +257,37 @@ By means of dynamic programming, the original problem (5) - (8) or (38) - (40), 
 # **2220->**
 
 > _**The method of conjugate directions.**_ 
-![](http://i.imgur.com/WZsfh3J.png)
+
+> ![](http://i.imgur.com/WZsfh3J.png)
 
 # **2260->**
 
 > _**The conditional gradient method.**_ It is used to solve the problems: 
-![](http://i.imgur.com/PaKoaeD.png)  - 
-a convex closed bounded set from Hilbert space 
-![](http://i.imgur.com/i1Xuiet.png). 
-The method remains in force also when U - a convex closed bounded set in a reflexive Banach space. 
+
+> ![](http://i.imgur.com/PaKoaeD.png)  - 
+
+> a convex closed bounded set from Hilbert space 
+
+> ![](http://i.imgur.com/i1Xuiet.png). 
+
+> The method remains in force also when U - a convex closed bounded set in a reflexive Banach space. 
 
 # **2300->**
 
 > _**The gradient projection method.**_ When U = H method goes into a gradient.
-![](http://i.imgur.com/10ogDNf.png) - 
-a positive quantity convenient to use only in cases where there is a clear formula for the projection point to the set.
+
+> ![](http://i.imgur.com/10ogDNf.png) - 
+
+> a positive quantity convenient to use only in cases where there is a clear formula for the projection point to the set.
 Examples: 
-1) The projection of the point
-![](http://i.imgur.com/Kz2vc0T.png) onto the ball; 
-2) the projection onto the hyperplane;
-3) if ![](http://i.imgur.com/DVUq9vh.png), operator  ![](http://i.imgur.com/H3d3Zjx.png) has an inverse.
+
+> 1) The projection of the point
+
+> ![](http://i.imgur.com/Kz2vc0T.png) onto the ball; 
+
+> 2) the projection onto the hyperplane;
+
+> 3) if ![](http://i.imgur.com/DVUq9vh.png), operator  ![](http://i.imgur.com/H3d3Zjx.png) has an inverse.
 
 # **2340->**
 
@@ -278,16 +298,25 @@ If U = H, then the problem is equivalent the problem of determining solving the 
 
 > _**Gradient method, the method of gradient projection  or the method of the conditional gradient.**_ 
 These methods are applicable to problems such as:
-1) the optimal control with free right end [6, p. 554-564]:
-![](http://i.imgur.com/XJ1njsN.png) 
-2)	Optimal control with discrete time [6, p. 565-571]:
+
+> 1) the optimal control with free right end [6, p. 554-564]:
+
+> ![](http://i.imgur.com/XJ1njsN.png) 
+
+> 2)	Optimal control with discrete time [6, p. 565-571]:
 ![](http://i.imgur.com/kgI87pi.png)
-3)	Optimal control of processes describable parabolic equations (the study of controlled thermal conductivity, diffusion, filtration, etc. [6, p. 571-581]):
-![](http://i.imgur.com/0IIMOSl.png)
-4)	Optimal control of oscillatory processes (to them lead the problem of the quieting the pitching of the ship or arrow of a crane, of the vibrating conveyors, the organization of vibration protection, of algoritmizatsii and etc.е [6, c. 582-591]):
-![](http://i.imgur.com/v0JF2hj.png)
-5)	Optimal control of processes describable Goursat-Darboux (in the study of sorption processes, drying and other [6, p. 591-594]):
-![](http://i.imgur.com/1FWopLX.png)
+
+> 3)	Optimal control of processes describable parabolic equations (the study of controlled thermal conductivity, diffusion, filtration, etc. [6, p. 571-581]):
+
+> ![](http://i.imgur.com/0IIMOSl.png)
+
+> 4)	Optimal control of oscillatory processes (to them lead the problem of the quieting the pitching of the ship or arrow of a crane, of the vibrating conveyors, the organization of vibration protection, of algoritmizatsii and etc.е [6, c. 582-591]):
+
+> ![](http://i.imgur.com/v0JF2hj.png)
+
+> 5)	Optimal control of processes describable Goursat-Darboux (in the study of sorption processes, drying and other [6, p. 591-594]):
+
+> ![](http://i.imgur.com/1FWopLX.png)
 
 # **2420->**
 
@@ -296,10 +325,14 @@ These methods are applicable to problems such as:
 # **2460->**
 
 > _**The method of moments.**_ Dynamic problem of optimal type of reduces to the problem of the form:
-![](http://i.imgur.com/7NOd1qH.png)
-This problem is - the problem of moments 
-![](http://i.imgur.com/1aDlBad.png)
-Suitable modifications of the method of coating can be used to solve this problem. Application of the method of moments to the various management tasks, see in the literature [6, c. 11] 
+
+> ![](http://i.imgur.com/7NOd1qH.png)
+
+> This problem is - the problem of moments 
+
+> ![](http://i.imgur.com/1aDlBad.png)
+
+> Suitable modifications of the method of coating can be used to solve this problem. Application of the method of moments to the various management tasks, see in the literature [6, c. 11] 
 
 # **2580->**
 
