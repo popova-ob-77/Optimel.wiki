@@ -264,9 +264,9 @@ The method remains in force also when U - a convex closed bounded set in a refle
 a positive quantity convenient to use only in cases where there is a clear formula for the projection point to the set.
 Examples: 
 1) The projection of the point
-![](http://i.imgur.com/Kz2vc0T.png) на шар; 
+![](http://i.imgur.com/Kz2vc0T.png) onto the ball; 
 2) the projection onto the hyperplane;
-3) if ![](http://i.imgur.com/DVUq9vh.png), оператор ![](http://i.imgur.com/H3d3Zjx.png) имеет обратный.
+3) if ![](http://i.imgur.com/DVUq9vh.png), operator  ![](http://i.imgur.com/H3d3Zjx.png) has an inverse.
 
 # **2340->**
 
