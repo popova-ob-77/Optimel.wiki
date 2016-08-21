@@ -89,7 +89,7 @@ Used if f (x) is piecewise continuous and piecewise smooth on [a, b] .That is, y
 # **940->**
 
 > _**The method of coating in multidimensional problems.**_ Modifications of this method of coatings on a class of functions
-![](http://i.imgur.com/Ra8xOVk.png).
+![](http://i.imgur.com/Ra8xOVk.png)
  
 > Generalization to more complex area, than a parallelepiped, on the multi-criteria problems see in the literature [1].
 
@@ -134,7 +134,10 @@ If minimized function polynomial, then used a cubical programming [8].
 # **1260->**
 
 > _**The method of penalty functions.**_ It is a simple and universal method. It has a wide choice of the penalty function that allows you to achieve a certain smoothness for ![](http://i.imgur.com/XIRsy5a.png), as well as its convexity. This will give the function convenient to calculate and its derivatives. There is sufficient freedom in the choice of the set ![](http://i.imgur.com/1CR8paq.png).
-It can be, for example, a ball or a parallelepiped ![](http://i.imgur.com/fXXo8lz.png). And other restrictions issued in the form ![](http://i.imgur.com/hSdgEaM.png), which are accounted by using of penalty functions. Therefore, it is  possible to formulate  the auxiliary problem (1) a more simply and conveniently for application of known and complex methods than the initial problem.
+
+> It can be, for example, a ball or a parallelepiped ![](http://i.imgur.com/fXXo8lz.png). 
+
+> And other restrictions issued in the form ![](http://i.imgur.com/hSdgEaM.png), which are accounted by using of penalty functions. Therefore, it is  possible to formulate  the auxiliary problem (1) a more simply and conveniently for application of known and complex methods than the initial problem.
 Examples of using this method, see in the literature [9].
 
 # **1300->**
@@ -146,7 +149,10 @@ Examples of using this method, see in the literature [9].
 # **1340->**
 
 > _**The gradient method.**_ Here the problem is solved ![](http://i.imgur.com/IvPXeam.png) - continuously differentiable function on ![](http://i.imgur.com/bBG5d5B.png).
-Then if ![](http://i.imgur.com/pBOBul4.png) the direction of most rapid increase of the function f (x) at a point x coincides with the direction of the gradient f "(x), and the direction of most rapid decrease - with the direction of the antigradient ![](http://i.imgur.com/0XPI8hd.png). Then ![](http://i.imgur.com/IbGr0pR.png) - a step of the gradient method.
+
+> Then if ![](http://i.imgur.com/pBOBul4.png) the direction of most rapid increase of the function f (x) at a point x coincides with the direction of the gradient f "(x), and the direction of most rapid decrease - with the direction of the antigradient ![](http://i.imgur.com/0XPI8hd.png). 
+
+> Then ![](http://i.imgur.com/IbGr0pR.png) - a step of the gradient method.
 
 # **1380->**
 
@@ -156,14 +162,18 @@ Then if ![](http://i.imgur.com/pBOBul4.png) the direction of most rapid increase
 
 > _**The method of subgradient projection.**_ Here the uses the following iterative method:
 ![](http://i.imgur.com/iT5VogA.png) 
-which represents a search a fixed point of the operator ![](http://i.imgur.com/IyazCF5.png). If f (x) is differentiable at all points ![](http://i.imgur.com/0RsVTPn.png), then (1) becomes a method of the gradient projection. And if ![](http://i.imgur.com/dNsazfE.png) - in the gradient method.
+
+> which represents a search a fixed point of the operator ![](http://i.imgur.com/IyazCF5.png). 
+
+> If f (x) is differentiable at all points ![](http://i.imgur.com/0RsVTPn.png), then (1) becomes a method of the gradient projection. And if ![](http://i.imgur.com/dNsazfE.png) - in the gradient method.
 Other methods for solving non-smooth problems [11].
 
 # **1460->**
 
 > _**Conditional gradient method.**_ If the initial problem ![](http://i.imgur.com/vil6vOu.png) - a convex closed bounded set from ![](http://i.imgur.com/RMIwzFo.png) transformed to the form 
 ![](http://i.imgur.com/IJjoNkr.png)
- then (1) becomes the linear programming problem.
+ 
+> then (1) becomes the linear programming problem.
  
 # **1500->**
 
@@ -194,16 +204,21 @@ Creation the effectively working and the enough universal the packages of minimi
 
 > _**Pontryagin maximum principle.**_ For the optimal control problem
 ![](http://i.imgur.com/BcdUB03.png)
-will prepared boundary value problem of the Pontryagin maximum principle using Teoremy1.
+
+> will prepared boundary value problem of the Pontryagin maximum principle using Teoremy1.
 Using Theorem 1, we obtain only necessary condition for optimality. To find the optimal control
-![](http://i.imgur.com/iUX8Rf9.png)
+
+> ![](http://i.imgur.com/iUX8Rf9.png)
 for the problem (1) - (4), it is necessary to solve the obtained by Theorem 1 for it boundary-value problem of the Pontryagin maximum principle.
 To do this, first try to determine the solution of the system
-![](http://i.imgur.com/dUbJlGs.png)
+
+> ![](http://i.imgur.com/dUbJlGs.png)
 on separate segments of time, within the which the control
-![](http://i.imgur.com/vEEruiN.png)
+
+> ![](http://i.imgur.com/vEEruiN.png)
 is a continuous, and then from the obtained "pieces" make up the solution on the entire segment course of the process, ensuring satisfaction of the boundary conditions and the conditions on the parameters [6, p. 392].
-Detailed solution of various problems of optimal control analyzed in the book [6, p. 372-461].
+
+> Detailed solution of various problems of optimal control analyzed in the book [6, p. 372-461].
 
 # **1940->**
 
@@ -236,13 +251,15 @@ Must either simplify the problem, either apply the decomposition, or to invent a
 
 > _**Newton's method.**_ It is used to solve the problems of the type:
 
-> ![](http://i.imgur.com/lfNoHeG.png)
+> ![](http://i.imgur.com/CVcvDG3.png)
 
 # **2100->**
 
-> _**Method of feasible directions.**_ 
+> _**Method of feasible directions.**_ Here:
 
-> ![](http://i.imgur.com/mELcoOH.png)
+> ![](http://i.imgur.com/jezu0FG.png)
+
+> ![](http://i.imgur.com/wKyxLIN.png)
 
 # **2140->**
 
