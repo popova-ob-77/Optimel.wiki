@@ -347,36 +347,36 @@ Suitable modifications of the method of coating can be used to solve this proble
 
 # **References**
 
->**1.** 286
+>**1.** ed. Moiseev N.N. (1979). The present state of the theory of operations research. Collected papers. Moskow: 'Nauka'.
 
->**2.** 319
+>**2.**  Fedorenko R.P. (1978). Approximate solution of optimal control problems. Moskow: 'Nauka'.
 
->**3.** 24
+>**3.** Aschepkov L.T., Belov B.I., Bulatov V.P., Vasiliev O.V., Srochko V.A., Tarasenko N.V. (1984). Methods for solving problems of mathematical programming and optimal control. Novosibirsk: 'Nauka'.
 
->**4.** 25
+>**4.** Aschepkov L.T. (1987). Optimal control discontinuous systems. Novosibirsk: 'Nauka'.
 
->**5.** 74
+>**5.** Vasilyev F.P., Obradovic D. (1993). Regularized proximal method for minimization problems with inexact initial data. Vychislychislitelnoy Journal of Mathematics and Mathematical Physics, 33(2), pp 179 - 188.
 
->**6.** Васильев
+>**6.** Vasilyev F.P. (2002). Optimization methods. Moscow: 'Factorial Press' Publishing House.
 
->**7.** 33
+>**7.** Batukhtin V.D., Mayboroda L.A. (1984). Optimization of discontinuous functions. Moscow: 'Nauka'.
 
->**8.** 70
+>**8.** Vasilyev F.P., Kovacs M. (1984). Regularization of ill-posed extremal problems at inexact initial data set. Computational mathematics, 13. Warszawa:Ba-nach Center Publication, pp. 237-263.
 
->**9.** 18
+>**9.** Aoki M. (1977). Introduction to optimization techniques. Moscow: 'Nauka'.
 
->**10.** 222
+>**10.** Nedich A. (1994). Regularized continuous gradient projection method for minimization problems with inexact initial data. Bulletin of Moscow University, Computational Mathematics and Cybernetics, 15(1), pp 3 - 10.
 
->**11.** 73
+>**11.** Vasilyev F.P., Solodkaya M.S., Yachimovich M.D. (1985) Regularizing-Wann linearization method in the presence of errors in the original data. Bulletin of Moscow University, Computational Mathematics and Cybernetics, 15(4), pp 1 - 8.
 
->**12.** 499
+>**12.** Moiseev N.N., Ivanilov Y.P., Stolyarova E.M. (1978). Optimization methods. Moscow: 'Nauka'.
 
->**13.** 525
+>**13.** Nesterov Y.E. (1989). Effective methods of nonlinear programming. Moscow: 'Radio and Communication'.
 
->**14.** 56
+>**14.** Vasiliev O.V. (1994). Optimization methods Lectures. Irkutsk: Publishing House of Irkutsk, University Press.
 
->**15.** 62
+>**15.** Vasilyev F.P. (1980 (1st edition), 1988 (2nd edition)). Numerical methods for solving extreme problems. Moscow: Nauka.
 
->**16.** 17
+>**16.** Antipin A.S. (2000). Methods for solving variational inequalities with con-constraints-bound. Journal vychislvychislitelnoy matematematiki and matematematicheskoy Physics, 40(9), pp. 1291-1307.
 
 
