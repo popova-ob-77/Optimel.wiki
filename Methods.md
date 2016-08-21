@@ -215,20 +215,20 @@ Must either simplify the problem, either apply the decomposition, or to invent a
 
 2020->
 
-> Method of dynamical programming. Задача оптимального управления (1) - (4) заменяется дискретной задачей оптимального управления. Для приближённого решения этой задачи используется схема Беллмана:
+> Method of dynamical programming. The optimal control problem (1) - (4) is replaced by the discrete optimal control problem. For an approximate solution of this problem use the scheme of Bellman:
 ![](http://i.imgur.com/2XghwnT.png)
-Для более точного решения и больших вариантов выбора способа аппроксимации задачи (1) – (4), используется схема Моисеева:
+For more accurate solution of and large variants of selection ways approximation of the problem (1) - (4), use the scheme of Moses:
 ![](http://i.imgur.com/fLd8ZDM.png)
-При помощи динамического программирования, исходная задача (5) – (8), или (38) – (40), или (9) – (12), сводится к последовательности вспомогательных и более простых задач минимизации функций меньшего числа переменных для определения ![](http://i.imgur.com/KZj6oz9.png)
+By means of dynamic programming, the original problem (5) - (8) or (38) - (40), or (9) - (12), is reduced to a sequence of auxiliary and simpler tasks function minimization smaller number of variables to determine ![](http://i.imgur.com/KZj6oz9.png)
 ![](http://i.imgur.com/IguGfkQ.png)
 
-> Если эти вспомогательные задачи решены с достаточной точно-стью, то и в исходной задаче глобальный минимум функции будет найден с высокой точностью.
+> If these auxiliary objects are solved with sufficient accuracy, then in the original problem the global minimum of the function will be found with high accuracy.
 
-> Примеры решения задач оптимального управления при наличии фазовых ограничений конечномерных задач минимизации специального типа для приведённых схем; задач определения пути решения проблемы синтеза; а так же задач формулировки достаточных условий оптимальности для задач оптимального управления приведены в книге [1, c. 463-492].
+> Examples of solution of problems of optimal control with phase constraints of finite-dimensional problems of minimization of special type for presented schema; problems of determining ways to solve the problem of synthesis; and also the formulation of sufficient optimality conditions for problems of optimal control are given in the book [1, c. 463-492].
 
 # **2060->**
 
-> _**Newton's method.**_ Используется для решения задач типа:
+> _**Newton's method.**_ It is used to solve the problems of the type:
 ![](http://i.imgur.com/lfNoHeG.png)
 
 # **2100->**
@@ -251,19 +251,22 @@ Must either simplify the problem, either apply the decomposition, or to invent a
 
 # **2260->**
 
-> _**The conditional gradient method.**_ Используется для решения задач: 
+> _**The conditional gradient method.**_ It is used to solve the problems: 
 ![](http://i.imgur.com/PaKoaeD.png)  - 
-выпуклое замкнутое ограниченное множество из гильбертово пространства 
+a convex closed bounded set from Hilbert space 
 ![](http://i.imgur.com/i1Xuiet.png). 
-Метод сохраняет силу и когда U - выпуклое замкнутое ограниченное множество из рефлексивного банахова пространства. 
+The method remains in force also when U - a convex closed bounded set in a reflexive Banach space. 
 
 # **2300->**
 
-> _**The gradient projection method.**_ При U=H метод переходит в градиентный.
-Этим методом:
+> _**The gradient projection method.**_ When U = H method goes into a gradient.
 ![](http://i.imgur.com/10ogDNf.png) - 
-положительная величина, удобно пользоваться лишь в тех случаях, когда имеется явная формула для проекции точки на множество.
-Примеры: 1) проекция точки ![](http://i.imgur.com/Kz2vc0T.png) на шар; 2) проекция на гиперплоскость; 3) если ![](http://i.imgur.com/DVUq9vh.png), оператор ![](http://i.imgur.com/H3d3Zjx.png) имеет обратный.
+a positive quantity convenient to use only in cases where there is a clear formula for the projection point to the set.
+Examples: 
+1) The projection of the point
+![](http://i.imgur.com/Kz2vc0T.png) на шар; 
+2) the projection onto the hyperplane;
+3) if ![](http://i.imgur.com/DVUq9vh.png), оператор ![](http://i.imgur.com/H3d3Zjx.png) имеет обратный.
 
 # **2340->**
 
