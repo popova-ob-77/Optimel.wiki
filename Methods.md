@@ -89,8 +89,9 @@ Used if f (x) is piecewise continuous and piecewise smooth on [a, b] .That is, y
 # **940->**
 
 > _**The method of coating in multidimensional problems.**_ Modifications of this method of coatings on a class of functions
-![](http://i.imgur.com/Ra8xOVk.png),
- generalization to more complex area, than a parallelepiped, on the multi-criteria problems see in the literature [1].
+![](http://i.imgur.com/Ra8xOVk.png).
+ 
+> Generalization to more complex area, than a parallelepiped, on the multi-criteria problems see in the literature [1].
 
 # **980->**
 
@@ -342,38 +343,40 @@ Suitable modifications of the method of coating can be used to solve this proble
 
 > _**The dynamic regularization method.**_ Theory and methods of inverse problems [16]. 
 
+> **__________________________________________________________________________________________________**
+
 # **References**
 
->1. 286
+>**1.** 286
 
->2. 319
+>**2.** 319
 
->3. 24
+>**3.** 24
 
->4. 25
+>**4.** 25
 
->5. 74
+>**5.** 74
 
->6. Васильев
+>**6.** Васильев
 
->7. 33
+>**7.** 33
 
->8. 70
+>**8.** 70
 
->9. 18
+>**9.** 18
 
->10. 222
+>**10.** 222
 
->11. 73
+>**11.** 73
 
->12. 499
+>**12.** 499
 
->13. 525
+>**13.** 525
 
->14. 56
+>**14.** 56
 
->15. 62
+>**15.** 62
 
->16. 17
+>**16.** 17
 
 
