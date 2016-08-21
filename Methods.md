@@ -115,103 +115,103 @@ Different variants of the method of linearization are described and analyzed in 
 
 # **1100->**
 
-> _**The method of conjugate directions.**_ Данный метод сходится к точке минимума гладких функций быстрее градиентного метода, так как в окрестности точки минимума гладкая функция может хорошо аппроксимироваться квадратичной функцией.
-Задача минимизации имеет вид:
+> _**The method of conjugate directions.**_ This method converges to the minimum point of smooth functions faster than gradient method, so as in the vicinity of the minimum point of a smooth function can be well approximated by a quadratic function.
+The minimization problem is:
 ![](http://i.imgur.com/sp64jJs.png)
-где A – симметричная положительная матрица, ![](http://i.imgur.com/Cs6vHwB.png).
-Чтобы решить не квадратичную задачу минимизации, необходимо чтобы матрица f"(x) вычислялась достаточно просто. А чтобы метод сходился, используют моменты обновления метода. Чаще всего в данном случае, метод сопряжённых направлений перерождается в метод скорейшего спуска. Для неквадратичных функций он чувствителен к погрешностям.
-Различные варианты этого метода и оценки скорости сходимости метода смотри в литературе [74].
+where A - the symmetric positive matrix, ![](http://i.imgur.com/Cs6vHwB.png).
+To solve not quadratic minimization problem, it is necessary that the matrix f "(x) was calculated simply. And in order to method to converge, usually used the moments of updating of the method. Most often, in this case, the method of conjugate directions turning into a method of of steepest descent. To non-quadratic functions it is sensitive  to inaccuracies.
+Various embodiments and the evaluation of the rate of convergence the method see in the literature [74].
 
 # **1140->**
 
-> _**Quadratic programming.**_ Квадратичное программирование [1, c. 288-292].
-Минимизируемая функция имеет вид 
+> _**Quadratic programming.**_ See in the literature [1, c. 288-292].
+Minimizing function has the form 
 ![](http://i.imgur.com/JECEj8g.png)
-Такие задачи часто возникают как вспомогательные при описании различных методов минимизации, поэтому вспомогательные методы в квадратичном программировании должны быть простыми. Об этом можно прочитать в [1+1, 33].
-Если минимизируемая функция многочлен, то используется кубическое программирование [70].
+Such problems often arise as an aid in describing the various minimization methods, so the helper methods in the quadratic programming should be simple. This can be found in [1 + 1, 33].
+If minimized function polynomial, then used a cubical programming [70].
 
 # **1260->**
 
-> _**The method of penalty functions.**_ Является простым и универсальным методом. Имеет богатый выбор штрафных функций, что позволяет добиться определённой гладкости для ![](http://i.imgur.com/XIRsy5a.png), а так же её выпуклости. Это позволит получить удобно вычисляемую функцию и её производные. Имеется достаточная свобода в выборе множества ![](http://i.imgur.com/1CR8paq.png).
-Оно может быть, например, шаром или параллелепипедом в ![](http://i.imgur.com/fXXo8lz.png). А остальные ограничения оформляются в виде ![](http://i.imgur.com/hSdgEaM.png), которые учитываются с помощью штрафных функций. Поэтому вспомогательные задачи (1) удаётся сформулировать более простыми и удобными для применения известных и сложных методов, чем исходная задача.
-Примеры использования данного метода смотри в литературе [18].
+> _**The method of penalty functions.**_ It is a simple and universal method. It has a wide choice of the penalty function that allows you to achieve a certain smoothness for ![](http://i.imgur.com/XIRsy5a.png), as well as its convexity. This will give the function convenient to calculate and its derivatives. There is sufficient freedom in the choice of the set ![](http://i.imgur.com/1CR8paq.png).
+It can be, for example, a ball or a parallelepiped ![](http://i.imgur.com/fXXo8lz.png). And other restrictions issued in the form ![](http://i.imgur.com/hSdgEaM.png), which are accounted by using of penalty functions. Therefore, it is  possible to formulate  the auxiliary problem (1) a more simply and conveniently for application of known and complex methods than the initial problem.
+Examples of using this method, see in the literature [18].
 
 # **1300->**
 
-> _**The method of barrier functions.**_ При реализации данного метода, чтобы изменить объём вычислительной работы и улучшить сходимость метода, соответствующим образом составляется барьерная функция вблизи заданного подмножества ![](http://i.imgur.com/Or4oNaG.png), который исключал бы возможность попадания очередного приближения xk на ![](http://i.imgur.com/GTVoRQ9.png).
+> _**The method of barrier functions.**_ In implementing this method to change the amount of computing work and improve the convergence of the method, appropriately will prepared the barrier function near a given subset ![](http://i.imgur.com/Or4oNaG.png), which whould exclude possibility of hit the next approximation xk on ![](http://i.imgur.com/GTVoRQ9.png).
 
-> Исследования данного метода изложены в литературе [222].
+> Studies of this method described in the literature [222].
 
 # **1340->**
 
-> _**The gradient method.**_ Здесь решается задача ![](http://i.imgur.com/IvPXeam.png) - непрерывно дифференцируемая функция на ![](http://i.imgur.com/bBG5d5B.png).
-Тогда при ![](http://i.imgur.com/pBOBul4.png) направление наибыстрейшего возрастания функции f(x) в точке x совпадает с направлением градиента f"(x), а направление наибыстрейшего убывания – с направлением антиградиента ![](http://i.imgur.com/0XPI8hd.png). Тогда ![](http://i.imgur.com/IbGr0pR.png) - шаг градиентного метода.
+> _**The gradient method.**_ Here the problem is solved ![](http://i.imgur.com/IvPXeam.png) - continuously differentiable function on ![](http://i.imgur.com/bBG5d5B.png).
+Then if ![](http://i.imgur.com/pBOBul4.png) the direction of most rapid increase of the function f (x) at a point x coincides with the direction of the gradient f "(x), and the direction of most rapid decrease - with the direction of the antigradient ![](http://i.imgur.com/0XPI8hd.png). Then ![](http://i.imgur.com/IbGr0pR.png) - a step of the gradient method.
 
 # **1380->**
 
-> _**The gradient projection method.**_ В том случае, если ![](http://i.imgur.com/yQJIeMJ.png) может не принадлежать X. Поэтому в этом методе точку ![](http://i.imgur.com/alLcPVP.png) проектируют на множество X, то есть ![](http://i.imgur.com/tuDL9sV.png) - положительная величина.
+> _**The gradient projection method.**_ If ![](http://i.imgur.com/yQJIeMJ.png) can not belong to X, then in this method the point ![](http://i.imgur.com/alLcPVP.png) is projected onto the set X, ie ![](http://i.imgur.com/tuDL9sV.png) - positive magnitude.
 
 # **1420->**
 
-> _**The method of subgradient projection.**_ Тут используется следующий итерационный метод:
+> _**The method of subgradient projection.**_ Here the uses the following iterative method:
 ![](http://i.imgur.com/iT5VogA.png) 
-который представляет из себя поиск неподвижной точки оператора ![](http://i.imgur.com/IyazCF5.png). Если f(x) дифференцируема во всех точках ![](http://i.imgur.com/0RsVTPn.png), то (1) превращается в метод проекции градиента. А при ![](http://i.imgur.com/dNsazfE.png) - в градиентный метод.
-Другие методы решения негладких задач [73].
+which represents a search a fixed point of the operator ![](http://i.imgur.com/IyazCF5.png). If f (x) is differentiable at all points ![](http://i.imgur.com/0RsVTPn.png), then (1) becomes a method of the gradient projection. And if ![](http://i.imgur.com/dNsazfE.png) - in the gradient method.
+Other methods for solving non-smooth problems [73].
 
 # **1460->**
 
-> _**Conditional gradient method.**_ Если исходную задачу ![](http://i.imgur.com/vil6vOu.png) - выпуклое замкнутое ограниченное множество из ![](http://i.imgur.com/RMIwzFo.png) преобразовать к виду 
+> _**Conditional gradient method.**_ If the initial problem ![](http://i.imgur.com/vil6vOu.png) - a convex closed bounded set from ![](http://i.imgur.com/RMIwzFo.png) transformed to the form 
 ![](http://i.imgur.com/IJjoNkr.png)
- то задача (1) превращается в задачу линейного программирования.
+ then (1) becomes the linear programming problem.
  
 # **1500->**
 
-> _**Newton's method.**_ Он имеет высокую скорость сходимости (квадратичную на классе сильновыпуклых задач). Трудоёмкость каждой итерации данного метода выше, чем в методах первого порядка, зато общий объём вычислительной работы, необходимой для решения задачи с требуемой точностью, оказывается меньше, чем при использовании простых методов [1, c. 300-307].
+> _**Newton's method.**_ It has high rate of convergence (quadratic on the class of strongly convex problems). The complexity of each iteration of this method is higher than in the methods of the first order, but total amount of computational work required to solve the problem with the required precision, is less than when using simple methods [1, c. 300-307].
 
 # **1540->**
 
-> _**One of the continuous methods with variable metric.**_ Эти методы являются непрерывными аналогами метода Ньютона и квазиньютоновских методов [1, c. 308-310].
+> _**One of the continuous methods with variable metric.**_ These methods are the continuous analogue of Newton method and quasi-Newton methods [1, c. 308-310].
 
 # **1580->**
 
-> _**Make the calculation yourself.**_ Сначала выбрать один из методов, в которых проще вычислить функцию и произвести грубый расчёт. А после уточнения минимизи-руемой функции, когда она станет намного сложнее, выбрать более сложные методы, где минимизирующую функцию вычислить сложнее, чем её производные или их аппроксимации.
+> _**Make the calculation yourself.**_ At first select one of the methods, in which is easier to compute the function and make a rough calculation. And after verification the function of minimizing when it becomes much more difficult, need to choose a more complex methods, where the function of minimizing to compute more complex than its derivatives or their approximations.
 
 # **1620->**
 
-> _**Packages of minimizing and their examples.**_ Принцип построения таких пакетов минимизации и их примеры приведены в [286, 499].
-Создание эффективно действующих и достаточно универсальных пакетов минимизации – это возможная и большая научно-техническая задача.
+> _**Packages of minimizing and their examples.**_ The principle of constructing such a package of minimizing and the examples of them are shown in [286, 499].
+Creation the effectively working and the enough universal the packages of minimizing - it is a possible and a large scientific and technical problem.
 
 # **1660->**
 
-> _**Methods for solving problems of minimization of large dimension.**_ Ещё о методах решения задач минимизации большой размерности смотри в литературе [222].
+> _**Methods for solving problems of minimization of large dimension.**_ More on methods for solving  of large-scale minimization problems, see in the literature [222].
 
 # **1820->**
 
-> _**Methods of linear programming with polynomial complexity.**_ Число элементарных операций для решения такой задачи меньше некоторого полинома от размерности задачи (см. в [525]).
+> _**Methods of linear programming with polynomial complexity.**_ The number of elementary operations for solving such a problem less, than some polynomial from dimension of the problem (см. в [525]).
 
 # **1900->**
 
-> _**Pontryagin maximum principle.**_ Для задачи оптимального управления
+> _**Pontryagin maximum principle.**_ For the optimal control problem
 ![](http://i.imgur.com/BcdUB03.png)
-составляется краевая задача принципа максимума Понтрягина при помощи Теоремы1.
-При помощи Теоремы 1 получается лишь необходимое условие оптимальности. Чтобы найти оптимальное управление
+will prepared boundary value problem of the Pontryagin maximum principle using Teoremy1.
+Using Theorem 1, we obtain only necessary condition for optimality. To find the optimal control
 ![](http://i.imgur.com/iUX8Rf9.png)
-для задачи (1) – (4), необходимо решить полученную по Теореме 1 для неё краевую задачу принципа максимума Понтрягина.
-Для этого сначала пытаются определить решение системы
+for the problem (1) - (4), it is necessary to solve the obtained by Theorem 1 for it boundary-value problem of the Pontryagin maximum principle.
+To do this, first try to determine the solution of the system
 ![](http://i.imgur.com/dUbJlGs.png)
-на отдельных отрезках времени, в пределах которых управление
+on separate segments of time, within the which the control
 ![](http://i.imgur.com/vEEruiN.png)
-является непрерывным, затем из полученных «кусков» составляют решение на всём отрезке протекания процесса, добиваясь удовлетворения краевых условий и условий на параметры [1, с. 392].
-Подробное решение различных задач оптимального управления разобрано в книге [1, c. 372-461].
+is a continuous, and then from the obtained "pieces" make up the solution on the entire segment course of the process, ensuring satisfaction of the boundary conditions and the conditions on the parameters [1, p. 392].
+Detailed solution of various problems of optimal control analyzed in the book [1, c. 372-461].
 
 # **1940->**
 
-> _**Perhaps only a numerical solution.**_ На данный момент для задач повышенной сложности возможно (известны способы) лишь численное решение. [1, с. 392]
-Необходимо либо упростить задачу, либо применить декомпозицию, либо придумать свой способ решения.
+> _**Perhaps only a numerical solution.**_ At the moment, for higher complexity problems available (known the methods) only numerical solution. [1, p. 392]
+Must either simplify the problem, either apply the decomposition, or to invent a way to solve.
 
 # **1980->**
 
-> _**Special methods taking into account the specifics.**_ (см. [56])
+> _**Special methods taking into account the specifics.**_ (see. [56])
 
 2020->
 
