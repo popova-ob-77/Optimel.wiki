@@ -84,13 +84,13 @@ Used if f (x) is piecewise continuous and piecewise smooth on [a, b] .That is, y
 
 # **900->**
 
-> _**Other methods of searching for a global minimum.**_ Read about other ways to find a global minimum in the literature [286, 509]. 
+> _**Other methods of searching for a global minimum.**_ Read about other ways to find a global minimum in the literature [1]. 
 
 # **940->**
 
 > _**The method of coating in multidimensional problems.**_ Modifications of this method of coatings on a class of functions
 ![](http://i.imgur.com/Ra8xOVk.png),
- generalization to more complex area, than a parallelepiped, on the multi-criteria problems see in the literature [286].
+ generalization to more complex area, than a parallelepiped, on the multi-criteria problems see in the literature [1].
 
 # **980->**
 
@@ -99,7 +99,7 @@ On this idea the gradient methods also based.
 
 > So, if ![](http://i.imgur.com/76wmHtw.png), then possible direction of decreasing - this is antigradient ![](http://i.imgur.com/a687N01.png). If the task is more complicated, then is necessary to use  projection of the original point the set X (for the methods of gradient projection and subgradient) or solve the problem of minimizing a linear function on the set X (the method of conditional gradient).
 
-> To the method of feasible directions was more effective than the gradient methods, it is necessary to use methods of choosing the possible directions of decreasing more simple and fairly convenient for implementation on a computer than the gradient methods. [319].
+> To the method of feasible directions was more effective than the gradient methods, it is necessary to use methods of choosing the possible directions of decreasing more simple and fairly convenient for implementation on a computer than the gradient methods. [2].
 
 # **1020->**
 
@@ -107,11 +107,11 @@ On this idea the gradient methods also based.
 If X0 - a multifaceted set, then the solving problem relates to the problem of quadratic programming.
 If Xk - this is a bounded set, then for solving the problem of linearization ![](http://i.imgur.com/YZfqvb0.png) is used the method of conditional gradient.
 If in the original problem ![](http://i.imgur.com/0yCEMbR.png) are absent, ie m=0, and ![](http://i.imgur.com/cKiKl2J.png), then linearization method turns into a gradient projection method.
-Different variants of the method of linearization are described and analyzed in the literature [24].
+Different variants of the method of linearization are described and analyzed in the literature [3].
 
 # **1060->**
 
-> _**Proximal method.**_ The presence addend ![](http://i.imgur.com/qoRRhg5.png) in the function to be minimized, which is transformed through the proximal operator, provides the solvability of the problem, improves convergence, stability of this method towards errors. Various embodiments of the proximal method and computational features, see the literature [25].
+> _**Proximal method.**_ The presence addend ![](http://i.imgur.com/qoRRhg5.png) in the function to be minimized, which is transformed through the proximal operator, provides the solvability of the problem, improves convergence, stability of this method towards errors. Various embodiments of the proximal method and computational features, see the literature [4].
 
 # **1100->**
 
@@ -120,27 +120,27 @@ The minimization problem is:
 ![](http://i.imgur.com/sp64jJs.png)
 where A - the symmetric positive matrix, ![](http://i.imgur.com/Cs6vHwB.png).
 To solve not quadratic minimization problem, it is necessary that the matrix f "(x) was calculated simply. And in order to method to converge, usually used the moments of updating of the method. Most often, in this case, the method of conjugate directions turning into a method of of steepest descent. To non-quadratic functions it is sensitive  to inaccuracies.
-Various embodiments and the evaluation of the rate of convergence the method see in the literature [74].
+Various embodiments and the evaluation of the rate of convergence the method see in the literature [5].
 
 # **1140->**
 
-> _**Quadratic programming.**_ See in the literature [1, c. 288-292].
+> _**Quadratic programming.**_ See in the literature [6, c. 288-292].
 Minimizing function has the form 
 ![](http://i.imgur.com/JECEj8g.png)
-Such problems often arise as an aid in describing the various minimization methods, so the helper methods in the quadratic programming should be simple. This can be found in [1 + 1, 33].
-If minimized function polynomial, then used a cubical programming [70].
+Such problems often arise as an aid in describing the various minimization methods, so the helper methods in the quadratic programming should be simple. This can be found in [6, 7].
+If minimized function polynomial, then used a cubical programming [8].
 
 # **1260->**
 
 > _**The method of penalty functions.**_ It is a simple and universal method. It has a wide choice of the penalty function that allows you to achieve a certain smoothness for ![](http://i.imgur.com/XIRsy5a.png), as well as its convexity. This will give the function convenient to calculate and its derivatives. There is sufficient freedom in the choice of the set ![](http://i.imgur.com/1CR8paq.png).
 It can be, for example, a ball or a parallelepiped ![](http://i.imgur.com/fXXo8lz.png). And other restrictions issued in the form ![](http://i.imgur.com/hSdgEaM.png), which are accounted by using of penalty functions. Therefore, it is  possible to formulate  the auxiliary problem (1) a more simply and conveniently for application of known and complex methods than the initial problem.
-Examples of using this method, see in the literature [18].
+Examples of using this method, see in the literature [9].
 
 # **1300->**
 
 > _**The method of barrier functions.**_ In implementing this method to change the amount of computing work and improve the convergence of the method, appropriately will prepared the barrier function near a given subset ![](http://i.imgur.com/Or4oNaG.png), which whould exclude possibility of hit the next approximation xk on ![](http://i.imgur.com/GTVoRQ9.png).
 
-> Studies of this method described in the literature [222].
+> Studies of this method described in the literature [10].
 
 # **1340->**
 
@@ -156,7 +156,7 @@ Then if ![](http://i.imgur.com/pBOBul4.png) the direction of most rapid increase
 > _**The method of subgradient projection.**_ Here the uses the following iterative method:
 ![](http://i.imgur.com/iT5VogA.png) 
 which represents a search a fixed point of the operator ![](http://i.imgur.com/IyazCF5.png). If f (x) is differentiable at all points ![](http://i.imgur.com/0RsVTPn.png), then (1) becomes a method of the gradient projection. And if ![](http://i.imgur.com/dNsazfE.png) - in the gradient method.
-Other methods for solving non-smooth problems [73].
+Other methods for solving non-smooth problems [11].
 
 # **1460->**
 
@@ -166,11 +166,11 @@ Other methods for solving non-smooth problems [73].
  
 # **1500->**
 
-> _**Newton's method.**_ It has high rate of convergence (quadratic on the class of strongly convex problems). The complexity of each iteration of this method is higher than in the methods of the first order, but total amount of computational work required to solve the problem with the required precision, is less than when using simple methods [1, c. 300-307].
+> _**Newton's method.**_ It has high rate of convergence (quadratic on the class of strongly convex problems). The complexity of each iteration of this method is higher than in the methods of the first order, but total amount of computational work required to solve the problem with the required precision, is less than when using simple methods [6, c. 300-307].
 
 # **1540->**
 
-> _**One of the continuous methods with variable metric.**_ These methods are the continuous analogue of Newton method and quasi-Newton methods [1, c. 308-310].
+> _**One of the continuous methods with variable metric.**_ These methods are the continuous analogue of Newton method and quasi-Newton methods [6, c. 308-310].
 
 # **1580->**
 
@@ -178,16 +178,16 @@ Other methods for solving non-smooth problems [73].
 
 # **1620->**
 
-> _**Packages of minimizing and their examples.**_ The principle of constructing such a package of minimizing and the examples of them are shown in [286, 499].
+> _**Packages of minimizing and their examples.**_ The principle of constructing such a package of minimizing and the examples of them are shown in [1, 12].
 Creation the effectively working and the enough universal the packages of minimizing - it is a possible and a large scientific and technical problem.
 
 # **1660->**
 
-> _**Methods for solving problems of minimization of large dimension.**_ More on methods for solving  of large-scale minimization problems, see in the literature [222].
+> _**Methods for solving problems of minimization of large dimension.**_ More on methods for solving  of large-scale minimization problems, see in the literature [10].
 
 # **1820->**
 
-> _**Methods of linear programming with polynomial complexity.**_ The number of elementary operations for solving such a problem less, than some polynomial from dimension of the problem (см. в [525]).
+> _**Methods of linear programming with polynomial complexity.**_ The number of elementary operations for solving such a problem less, than some polynomial from dimension of the problem (see in [13]).
 
 # **1900->**
 
@@ -201,17 +201,17 @@ To do this, first try to determine the solution of the system
 ![](http://i.imgur.com/dUbJlGs.png)
 on separate segments of time, within the which the control
 ![](http://i.imgur.com/vEEruiN.png)
-is a continuous, and then from the obtained "pieces" make up the solution on the entire segment course of the process, ensuring satisfaction of the boundary conditions and the conditions on the parameters [1, p. 392].
-Detailed solution of various problems of optimal control analyzed in the book [1, c. 372-461].
+is a continuous, and then from the obtained "pieces" make up the solution on the entire segment course of the process, ensuring satisfaction of the boundary conditions and the conditions on the parameters [6, p. 392].
+Detailed solution of various problems of optimal control analyzed in the book [6, p. 372-461].
 
 # **1940->**
 
-> _**Perhaps only a numerical solution.**_ At the moment, for higher complexity problems available (known the methods) only numerical solution. [1, p. 392]
+> _**Perhaps only a numerical solution.**_ At the moment, for higher complexity problems available (known the methods) only numerical solution. [6, p. 392]
 Must either simplify the problem, either apply the decomposition, or to invent a way to solve.
 
 # **1980->**
 
-> _**Special methods taking into account the specifics.**_ (see. [56])
+> _**Special methods taking into account the specifics.**_ (see. [14])
 
 2020->
 
@@ -224,7 +224,7 @@ By means of dynamic programming, the original problem (5) - (8) or (38) - (40), 
 
 > If these auxiliary objects are solved with sufficient accuracy, then in the original problem the global minimum of the function will be found with high accuracy.
 
-> Examples of solution of problems of optimal control with phase constraints of finite-dimensional problems of minimization of special type for presented schema; problems of determining ways to solve the problem of synthesis; and also the formulation of sufficient optimality conditions for problems of optimal control are given in the book [1, c. 463-492].
+> Examples of solution of problems of optimal control with phase constraints of finite-dimensional problems of minimization of special type for presented schema; problems of determining ways to solve the problem of synthesis; and also the formulation of sufficient optimality conditions for problems of optimal control are given in the book [6, p. 463-492].
 
 # **2060->**
 
@@ -270,35 +270,35 @@ Examples:
 
 # **2340->**
 
-> _**The proximal method.**_ Для дифференцируемых функций J(u) данный метод превращается в метод проекции градиента в неявной форме.
-Если U=H, то задача равносильна задаче определения решения линейного оперативного управления.
+> _**The proximal method.**_ For differentiable functions J (u), this method turns into a gradient projection method in an implicit form.
+If U = H, then the problem is equivalent the problem of determining solving the linear of operational management.
 
 # **2380->**
 
 > _**Gradient method, the method of gradient projection  or the method of the conditional gradient.**_ 
-Данные методы применимы к задачам типа:
-1)	оптимальное управление со свободным правым концом [1, c. 554-564]:
+These methods are applicable to problems such as:
+1) the optimal control with free right end [6, p. 554-564]:
 ![](http://i.imgur.com/XJ1njsN.png) 
-2)	Оптимальное управление с дискретным временем [1, c. 565-571]:
+2)	Optimal control with discrete time [6, p. 565-571]:
 ![](http://i.imgur.com/kgI87pi.png)
-3)	Оптимальное управление процессами, описываемыми параболическими уравнениями (изучение управляемых процессов теплопроводности, диффузии, фильтрации и тому подобное [1, c. 571-581, 107, 122-124, 228, 287, 289, 467, 504, 779]):
+3)	Optimal control of processes describable parabolic equations (the study of controlled thermal conductivity, diffusion, filtration, etc. [6, p. 571-581]):
 ![](http://i.imgur.com/0IIMOSl.png)
-4)	Оптимальное управление колебательными процессами (к ним приводят задачи об успокоении качки судна или стрелы подъёмного крана, о работе вибротранспортёров, об организации виброзащиты, алгоритмизации и тому подобное [1, c. 582-591, 122-124, 354, 355, 395, 557, 596, 599, 641, 698, 706, 802, 812]):
+4)	Optimal control of oscillatory processes (to them lead the problem of the quieting the pitching of the ship or arrow of a crane, of the vibrating conveyors, the organization of vibration protection, of algoritmizatsii and etc.е [6, c. 582-591]):
 ![](http://i.imgur.com/v0JF2hj.png)
-5)	Оптимальное управление процессами, описываемыми уравнением Гурса-Дарбу (при исследовании процессов сорбции, сушки и другое [1, c. 591-594, 51, 104, 135, 136, 268, 540, 575, 664, 698]):
+5)	Optimal control of processes describable Goursat-Darboux (in the study of sorption processes, drying and other [6, p. 591-594]):
 ![](http://i.imgur.com/1FWopLX.png)
 
 # **2420->**
 
-> _**The mathematical apparatus for solving inverse problems.**_ Это возможно, так как задачи наблюдения – это подкласс обратных задач, а, следовательно, к нему относятся и двойственные к ним задачи управления [1, c. 595-604].
+> _**The mathematical apparatus for solving inverse problems.**_ This is possible because the problem of observation - is a subclass of inverse problems, and therefore, It includes and dual to them management tasks [6, p. 595-604].
 
 # **2460->**
 
-> _**The method of moments.**_ Динамическая задача оптимального вида сводится к задаче вида:
+> _**The method of moments.**_ Dynamic problem of optimal type of reduces to the problem of the form:
 ![](http://i.imgur.com/7NOd1qH.png)
-Эта задача представляет собой  -проблему моментов 
+This problem is - the problem of moments 
 ![](http://i.imgur.com/1aDlBad.png)
-Для решения этой задачи можно использовать подходящие модификации метода покрытий. Применение метода момента к различным задачам управления смотри в литературе [1, c. 11] 
+Suitable modifications of the method of coating can be used to solve this problem. Application of the method of moments to the various management tasks, see in the literature [6, c. 11] 
 
 # **2580->**
 
@@ -313,16 +313,16 @@ Examples:
 
 # **2660->**
 
-> _**A regularization method.**_ Составляется вспомогательная задача: 
+> _**A regularization method.**_ Make up the auxiliary problem: 
 ![](http://i.imgur.com/ytEaV43.png)
 
 # **2700->**
 
-> _**One of the principal methods of regularization, modified at the expanded set.**_ Один из основных методов регуляризации: стабилизации [1, c. 663-665], невязки [1, c. 666-667] или квазирешений [1, c. 667-669]. Метод выбирается, так же как и для обычных нерегуляризованных задач, учитывая априорную информацию об исходной задаче.
+> _**One of the principal methods of regularization, modified at the expanded set.**_ One of the principal methods of regularization: stabilization [6, p. 663-665], the residual [6, p. 666-667] or quasi-solutions [6, p. 667-669]. The method is chosen, as well as for ordinary nonregularized tasks, taking into account the prior information about the original problem.
 
 # **2740->**
 
-> _**The one of the main optimization methods, wich was subjected to regularization.**_ Один из основных методов оптимизации: метод проекции градиента [1, c. 670-678], метод условного градиента [1, c. 678-684], проксимальный метод [1, c. 685-690], метод Ньютона [1, c. 690-697], непрерывный метод проекции градиента [1, c. 697-703]. Другие варианты регуляризованных методов можно посмотреть в [62-64, 147, 149-153, 155-159, 168, 171-174, 176-178, 185, 389, 522, 537].
+> _**The one of the main optimization methods, wich was subjected to regularization.**_ One of the main methods of optimization: gradient projection method [6, p. 670-678], the method of conditional gradient [6, p. 678-684], proximal method [6, p. 685-690], Newton's method [6, p. 690-697], a continuous gradient projection method [6, p. 697-703]. Other options regularized methods can be found in [15].
 
 # **2780->**
 
@@ -340,4 +340,40 @@ Examples:
 
 # **2900->**
 
-> _**The dynamic regularization method.**_ Theory and methods of inverse problems [17]. 
+> _**The dynamic regularization method.**_ Theory and methods of inverse problems [16]. 
+
+# **References**
+
+>1. 286
+
+>2. 319
+
+>3. 24
+
+>4. 25
+
+>5. 74
+
+>6. Васильев
+
+>7. 33
+
+>8. 70
+
+>9. 18
+
+>10. 222
+
+>11. 73
+
+>12. 499
+
+>13. 525
+
+>14. 56
+
+>15. 62
+
+>16. 17
+
+
