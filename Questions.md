@@ -54,62 +54,70 @@
 
 # **1040->**
 
-> Быстросходящийся метод для определения значений проксимального оператора в требуемых точках (x,a).
-Чтобы вычислить проксимальный оператор для определения 
+> The rapidly converging method for the determination the proximal operator in the required points (x, a).
+To calculate the proximal operator for determine 
 ![](http://i.imgur.com/nFzrUhR.png) 
-нужно решить задачу оптимизации [1, c. 278-284]
+need to solve the optimization problem [1, c. 278-284]
 ![](http://i.imgur.com/TFZs8bZ.png)
-при
+at
 ![](http://i.imgur.com/FT3yIO8.png)            
-Если исходная функция f(x) дифференцируема на X, то xk будет решением, если 
+If the initial function f (x) is differentiable on X, then xk will be a solution, if
 ![](http://i.imgur.com/HPpMZjd.png).
-Если использовать характеристическое свойство проекции, то
+If you use the characteristic property of projection, then
 ![](http://i.imgur.com/7sdhpHA.png)
-следовательно, для определения ![](http://i.imgur.com/KiEyico.png) имеет место метод проекции градиента в неявной форме, когда ![](http://i.imgur.com/KiEyico.png) явно не выражено через предыдущее приближение xk и определяется как решение указанного уравнения (3).
-Чтобы получить функцию (2), необходимо будет зафиксировать точку ![](http://i.imgur.com/aP9IjF4.png) и число ![](http://i.imgur.com/Flu9DWG.png) и ввести переменную ![](http://i.imgur.com/OkfMEIS.png). Вводимый оператор должен будет каждой точке ![](http://i.imgur.com/otwB3ZL.png) и числу ![](http://i.imgur.com/ZRPNNZj.png) ставить в соответствие решение ![](http://i.imgur.com/85dqQqF.png) задачи (1).
-Если проксимальный оператор сложнее получить, чем составить функцию ![](http://i.imgur.com/J8sJu2J.png), для которой определялась точка ![](http://i.imgur.com/g5mAxeR.png) из условия
+hence, for determining ![](http://i.imgur.com/KiEyico.png) there is a gradient projection method in an implicit form, when ![](http://i.imgur.com/KiEyico.png) not explicitly expressed by the previous approximation xk and is defined as solution of this equation (3).
+To get the function (2), will be necessary to fix the point ![](http://i.imgur.com/aP9IjF4.png) and number ![](http://i.imgur.com/Flu9DWG.png) and enter a variable ![](http://i.imgur.com/OkfMEIS.png). The entered operator should each point ![](http://i.imgur.com/otwB3ZL.png) and number ![](http://i.imgur.com/ZRPNNZj.png) put into conformity the solution of the problem ![](http://i.imgur.com/85dqQqF.png) (1).
+If the proximal operator harder to get than to make the function
+![](http://i.imgur.com/J8sJu2J.png), for which the point was determined ![](http://i.imgur.com/g5mAxeR.png) from condition
 ![](http://i.imgur.com/b7uMlXd.png)
-и не требовалось бы большого объёма вычислений, то производятся такие вычисления.
-После линейной аппроксимации минимизируемой функции и функций, задающих ограничения, должна получиться функция:
+and would not require a large volume of calculations, then will be made the such calculations.
+After the linear approximation the function of minimizing and functions, that define the limits, should get the function:
 ![](http://i.imgur.com/LSp90TD.png)
- и множество
+ and the set
 ![](http://i.imgur.com/BQIytpz.png)
-Задачу минимизации 
+The optimization problem 
 ![](http://i.imgur.com/9Yx9fZk.png) 
-необязательно решать точно, достаточно определить точку ![](http://i.imgur.com/mOJYeyA.png) из указанного выше условия [1, c. 284-287].
+not necessarily solve precisely, sufficiently determine the point ![](http://i.imgur.com/mOJYeyA.png) of the above condition [1, c. 284-287].
 
 # **1080->**
 
-> Не квадратичная, но с условием, что матрица f"(x) вычисляется достаточно просто.
+> Not quadratic, but with the proviso that the matrix f "(x) is calculated simply.
 
 # **1120->**
 
-> Иногда ищется точка до многогранного множества или проекция на такое множество.
+> Sometimes is searched point until a polyhedral set or projection onto a set.
 
 # **1160->**
 
-> Заменить в задаче минимизации множество на более «простую» структуру за счёт свойств вспомогательных задач, а целевую функцию сделать более «сложной», добавив слагаемые, учитывающие ограничения, задающие множество исходной задачи.
+> Replace in the problem of minimizing the set on a more "simple" structure at the expense of properties of the auxiliary problems, and the objective function will made a more 'complex', adding summands, taking into account the limitations that define the set of the initial problem.
 
 # **1200->**
 
-> Проще отыскать минимальное решение (корня) некоторого уравнения нежели седловую точку модифицированной функции Лагранжа.
-Для определения седловой точки функции Лагранжа, исходная задача минимизации заменяется на такую:
+> The easiest way to find the minimal solution (root) of an equation than a saddle point of the modified Lagrange function.
+To determine the saddle point of the Lagrange function, the original problem of minimizing replaced by the following:
 ![](http://i.imgur.com/Z40bgqr.png)
-где ![](http://i.imgur.com/2Tcf02y.png) - модифицированная функция Лагранжа;
-А – положительная произвольная фиксированная константа.
-Здесь ![](http://i.imgur.com/60Opxdx.png) - седловая точка функции Лагранжа. Для её определения сначала ищется ![](http://i.imgur.com/A0zh4zo.png).
+
+> where ![](http://i.imgur.com/2Tcf02y.png) - 
+
+> modified Lagrange function;
+А – positive and an arbitrary fixed constant.
+
+> Here ![](http://i.imgur.com/60Opxdx.png) - a saddle point of the Lagrange function. For its definition is first searched
+![](http://i.imgur.com/A0zh4zo.png).
 ![](http://i.imgur.com/QglrvDC.png)
-Чтобы найти минимальный корень уравнения исходная функция
+
+> To find the minimal root of the initial function
 ![](http://i.imgur.com/w8W7Dv8.png) 
-фиксированы и являются параметрами метода.
-Если ![](http://i.imgur.com/ES5Jkja.png) то задача минимизации сводится к поиску минимального корня уравнения p(t)=0.
+
+> fixed and are the method parameters.
+If ![](http://i.imgur.com/ES5Jkja.png) then the minimization problem is reduced to finding the minimal root of the equation p(t)=0.
 
 # **1240->**
 
 > Задача минимизации заменяется вспомогательными функциями и конструкциями, чтобы произвести минимизацию с новой целевой функцией.
 В противном случае вместо задачи минимизации решаются другие задачи поиска.
 
-1280->
+# **1280->**
 
 > Необходимо решить задачу минимизации последовательности задач ![](http://i.imgur.com/3Ko5h5k.png), обладающих какими-либо дополнительными свойствами.
 
@@ -277,33 +285,49 @@
 
 # **2680->**
 
-> _**Задача первого типа:**_ 
-![](http://i.imgur.com/uvvbLKZ.png)
-![](http://i.imgur.com/WJ7apRC.png)
-where the value is searched ![](http://i.imgur.com/PUHLuf9.png)
-Multiple (2) a non-empty,U0 it is known, and instead functions
-![](http://i.imgur.com/zmoJHl5.png)
-known their approximations, satisfying the conditions
-![](http://i.imgur.com/466eyEQ.png)
-Методы для решения задач первого типа [445, 501, 507, 697, 817]. Неустойчивость по функции.
+> _**The problem of the first type
+:**_ 
 
-> _**Задача второго типа:**_
-![](http://i.imgur.com/QwPQvAY.png)
-There is searched value close to
+> ![](http://i.imgur.com/uvvbLKZ.png)
+![](http://i.imgur.com/WJ7apRC.png)
+
+> where the value is searched ![](http://i.imgur.com/PUHLuf9.png)
+
+> Multiple (2) a non-empty,U0 it is known, and instead functions
+![](http://i.imgur.com/zmoJHl5.png)
+
+> known their approximations, satisfying the conditions
+![](http://i.imgur.com/466eyEQ.png)
+
+> Methods for solving problems of the first type [445, 501, 507, 697, 817]. Instability by function.
+
+> _**The problem of the second type:**_
+
+> ![](http://i.imgur.com/QwPQvAY.png)
+
+> There is searched value close to
 ![](http://i.imgur.com/0R3joyX.png)
-close in the metric U to the set
+
+> close in the metric U to the set
 ![](http://i.imgur.com/JlBBvIK.png)
-It is assumed that
+
+> It is assumed that
 ![](http://i.imgur.com/0PUAVzV.png)
-Instability in the argument.
+
+> Instability in the argument.
 
 # **2760->**
 
-> _**Properties 1:**_ ![](http://i.imgur.com/WlNZEg2.png)
+> _**Properties 1:**_ 
+
+> ![](http://i.imgur.com/WlNZEg2.png)
 there is a stabilizer in the desired metric and makes conditions:
-![](http://i.imgur.com/wnEepvt.png)
-scalar parameter error.
-When selecting the stabilizer ![](http://i.imgur.com/tnrJHDD.png) it is necessary to verify ownership of at least one solution ![](http://i.imgur.com/c4eSKIi.png) of the initial problem the field of determining ![](http://i.imgur.com/Lsj6ShT.png).
+
+> ![](http://i.imgur.com/wnEepvt.png)
+
+> scalar parameter error.
+
+> When selecting the stabilizer ![](http://i.imgur.com/tnrJHDD.png) it is necessary to verify ownership of at least one solution ![](http://i.imgur.com/c4eSKIi.png) of the initial problem the field of determining ![](http://i.imgur.com/Lsj6ShT.png).
 
 > There ![](http://i.imgur.com/r9a82s4.png) means that the solution ![](http://i.imgur.com/c4eSKIi.png) has additional properties of "smoothness" (continuity, Holder continuity, availability of derivatives and etc.).
 
@@ -315,6 +339,8 @@ When selecting the stabilizer ![](http://i.imgur.com/tnrJHDD.png) it is necessar
 
 > Data 2 - when it is known evaluation values stabilizer on any element:
 ![](http://i.imgur.com/aXHRkag.png)
-stabilizer of the original problem in the metric of M; set ![](http://i.imgur.com/0x2Mxy2.png)
-non-empty.
 
+> stabilizer of the original problem in the metric of M; 
+
+> set ![](http://i.imgur.com/0x2Mxy2.png)
+non-empty.
