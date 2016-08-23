@@ -57,7 +57,7 @@
 > The rapidly converging method for the determination the proximal operator in the required points (x, a).
 To calculate the proximal operator for determine 
 ![](http://i.imgur.com/nFzrUhR.png) 
-need to solve the optimization problem [1, c. 278-284]
+need to solve the optimization problem [1, pp. 278-284]
 ![](http://i.imgur.com/TFZs8bZ.png)
 at
 ![](http://i.imgur.com/FT3yIO8.png)            
@@ -77,7 +77,7 @@ After the linear approximation the function of minimizing and functions, that de
 ![](http://i.imgur.com/BQIytpz.png)
 The optimization problem 
 ![](http://i.imgur.com/9Yx9fZk.png) 
-not necessarily solve precisely, sufficiently determine the point ![](http://i.imgur.com/mOJYeyA.png) of the above condition [1, c. 284-287].
+not necessarily solve precisely, sufficiently determine the point ![](http://i.imgur.com/mOJYeyA.png) of the above condition [1, pp. 284-287].
 
 # **1080->**
 
@@ -193,9 +193,9 @@ If simplification of mathematical models could not cover the essential aspects o
 > Linear Programming (LP) has a rich arsenal of techniques.
 The main and most effective method of solving linear practical problems of large size is the simplex method.
 
-> To implement the simplex method on a computer, you must choose a suitable modification of the method to study the influence of errors on the simplex process, organize store information initial and current (in [116, 516, 586, 620], see.).In addition to the simplex method, there are other finite, iterative methods LP (see Ref. [52]).
-In order to better take into account the certain characteristics of transport problems, other methods are used LP (see Ref. [52]).
-To explore the many existing methods PL read about them in the book [586].
+> To implement the simplex method on a computer, you must choose a suitable modification of the method to study the influence of errors on the simplex process, organize store information initial and current (in [2], see.).In addition to the simplex method, there are other finite, iterative methods LP (see Ref. [3]).
+In order to better take into account the certain characteristics of transport problems, other methods are used LP (see Ref. [3]).
+To explore the many existing methods PL read about them in the book [4].
 Simplex method is not applicable, if the problem is degenerate. For example, an artificially dreamed up linear programming problem.
 
 # **1880->**
@@ -205,7 +205,7 @@ Simplex method is not applicable, if the problem is degenerate. For example, an 
 Examples of such tasks:
 1) Get into a given point or region of outer space in minimum time;
 2) For a given moment of time to get in a given region of space at a given speed (make a soft landing) and with a maximum weight of the machine or with a minimum expenditure of energy;
-3) To achieve a certain speed in a minimum of time [1, page 378.]
+3) To achieve a certain speed in a minimum of time [1, p. 378.]
 4) The mechanics of flight of aircraft in space and atmosphere;
 5) drive operation;
 6) The work of chemical and nuclear reactors;
@@ -241,9 +241,9 @@ This optimal control problem can be of the form
 
 > Here, the control problem can be written as the operator equation:
  
-> ![](http://i.imgur.com/VDKjb8k.png)  
+> ![](http://i.imgur.com/VDKjb8k.png) - 
 
-> - a continuous linear operator acting from a Hilbert space into a Hilbert space F, i.e
+> a continuous linear operator acting from a Hilbert space into a Hilbert space F, i.e
 
 > ![](http://i.imgur.com/BmzIR6c.png). 
 
@@ -259,44 +259,44 @@ called signal. Here ![](http://i.imgur.com/LJToCb6.png) - operator conjugate to 
 
 # **2440->**
 
-> ![](http://i.imgur.com/OIoArYH.png)
-- bounded measurable function almost everywhere on the interval [0, T] satisfying the inequality
+> ![](http://i.imgur.com/OIoArYH.png) -
+bounded measurable function almost everywhere on the interval [0, T] satisfying the inequality
 ![](http://i.imgur.com/ysMeNti.png),  
 Given a point 
 ![](http://i.imgur.com/pcob9yp.png). 
 
 > Let us seek an admissible control that the
-![](http://i.imgur.com/cT5xHls.png) 
-- trajectory of system which corresponding the management u.
+![](http://i.imgur.com/cT5xHls.png) - 
+trajectory of system which corresponding the management u.
 
 # **2480->**
 
-> This is impossible without the use of methods of approximate solutions of boundary value problems and approximate calculation of the occurring integrals  [74, 89, 480, 481, 630-635]. Therefore, the initial problem of optimal control is replaced by a sequence of approximating auxiliary extreme problems. Approximation of the various classes of extremum problems [2-4, 111, 114, 120, 129, 140, 141, 152, 153, 170, 184, 303, 339, 340, 360, 362, 363, 402, 461, 462, 464, 467, 501, 502, 504, 593-599, 607, 700, 720].
+> This is impossible without the use of methods of approximate solutions of boundary value problems and approximate calculation of the occurring integrals  [5-7]. Therefore, the initial problem of optimal control is replaced by a sequence of approximating auxiliary extreme problems. Approximation of the various classes of extremum problems [8-10].
 
 # **2520->**
 
 > It can also refer to one of the types of tasks:
-1) quadratic optimal control problem [1, c. 710-719]:
+1) quadratic optimal control problem [1, pp. 710-719]:
 
 > ![](http://i.imgur.com/zT9gusd.png)
 
-> 2) the quadratic problem with phase constraints [1, c. 726-732]:
+> 2) the quadratic problem with phase constraints [1, pp. 726-732]:
 
 > ![](http://i.imgur.com/IAVrhtx.png)
 
-> 3) the quadratic problem with the variable management area [1, c. 742-749]: 
+> 3) the quadratic problem with the variable management area [1, pp. 742-749]: 
 
 > ![](http://i.imgur.com/36DKjjW.png)
 
-> 4) the problem of fast action [1, c. 750-757]:
+> 4) the problem of fast action [1, pp. 750-757]:
 
 > ![](http://i.imgur.com/Ax7JGbE.png)
 
-> 5) problem of optimal heating of the rod [1, c. 757]:
+> 5) problem of optimal heating of the rod [1, pp. 757]:
 
 > ![](http://i.imgur.com/zmEnUuG.png)
 
-> 6) maximin problem (there are in game theory, theory of operations research in matters of approximation of functions, the study of the influence of errors of initial data to solve the problem of minimizing, and so on) [1, c. 775-787, 2-4, 26, 30, 153, 218-220, 310-313, 340, 392, 399, 402, 419, 431, 432, 479, 501, 532, 537, 551-554, 569-571, 594, 595, 650, 687, 689, 720, 754, 755, 801]:
+> 6) maximin problem (there are in game theory, theory of operations research in matters of approximation of functions, the study of the influence of errors of initial data to solve the problem of minimizing, and so on) [1, pp. 775-787, 7]:
 
 > ![](http://i.imgur.com/Q2C325o.png)
 
@@ -329,7 +329,7 @@ Given a point
 > known their approximations, satisfying the conditions
 ![](http://i.imgur.com/466eyEQ.png)
 
-> Methods for solving problems of the first type [445, 501, 507, 697, 817]. Instability by function.
+> Methods for solving problems of the first type [11]. Instability by function.
 
 > _**The problem of the second type:**_
 
@@ -374,3 +374,29 @@ there is a stabilizer in the desired metric and makes conditions:
 
 > set ![](http://i.imgur.com/0x2Mxy2.png)
 non-empty.
+
+**__________________________________________________________________________________**
+
+# **References**
+
+> 1. 1
+
+> 2. 116
+
+> 3. 52
+
+> 4. 586
+
+> 5. 74
+
+> 6. 89
+
+> 7. 480
+
+> 8. 2
+
+> 9. 111
+
+> 10. 114
+
+> 11. 445
