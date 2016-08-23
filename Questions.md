@@ -176,55 +176,58 @@ Examples application tasks that can be solved by methods of linear programming:
 
 > 3) Transportation problem. There are r quarry, where sand is extracted, and the river sand of consumers (factories for the production of bricks). In the i-th career ai daily extracted tons of sand, and for the j-th user is required Vj tons of sand every day. If Sij - the cost of transporting tons of sand from the i-th career j-th user, then you need to create a transportation plan ton of sand so that the entire cost of traffic was minimal.
 
-> Эти примеры являются приближённой или упрощённой математической моделью реальных задач.
-Если упрощение математической модели не смогло охватить существенные стороны исследуемого явления, и был получен результат, существенно расходящийся с реальностью, то математическая модель дорабатывается, изменяется, с учётом вновь поступившей информации после первого решения задачи. Полученные после анализа усовершенствованной модели данные сопоставляются с реальными.
+> These examples are approximate or simplified mathematical model of real-world problems.
+If simplification of mathematical models could not cover the essential aspects of investigated phenomenon, and the result was obtained, significantly diverges with reality, then the mathematical model is is being finalized, changes, taking into account the new information received after the first solution to the problem. Obtained after analysis of an improved model data are compared with the real.
 
-> И лишь при высокой степени адекватности к моделируемому явлению математическая модель может быть использована для более глубокого анализа явления и проникновения в его сущность, для выработки целенаправленного управления.
+> And only with a high degree of adequacy to the simulated phenomenon the mathematical model can be used for more in-depth analysis of the phenomenon and penetration into its essence, for generating of purposeful management.
 
-> Линейные модели, приводящие к задачам вида
-![](http://i.imgur.com/V9CD1tL.png)
-![](http://i.imgur.com/zwgoEBr.png)
- заданные числа, причём не все из чисел ![](http://i.imgur.com/E3i10jK.png) и не все из ![](http://i.imgur.com/6pb7ebS.png) равны 0;
-![](http://i.imgur.com/M3eOWW6.png) - заданное подмножество индексов из множества {1, 2, …, n}, вполне пригодны для исследования многих реальных явлений или для их анализа могут быть использованы теория и методы линейного программирования.
+> Linear models, leading to the problems of the form
 
-> Линейное программирование (ЛП) обладает богатым арсеналом методов.
-Основным и наиболее эффективным методом решения линейных практических задач большого размера является симплекс-метод.
+> ![](http://i.imgur.com/V9CD1tL.png)
 
-> Чтобы реализовать симплекс-метод на компьютере, необходимо выбрать подходящую модификацию метода, изучить влияние погрешности на симплекс-процесс, организовать хранение информации исходной и текущей (см. в [116, 516, 586, 620]).
-Кроме симплекс-метода существуют другие конечные, итерационные методы ЛП (см. в [52]).
-Чтобы лучше учесть определённые особенности транспортных задач, используются другие методы ЛП (см. в [52]).
-Чтобы изучить множество существующих методов ЛП читай в книге [586].
-Симплекс-метод не применим, если задача вырождена. Например, искусственно придуманная задача линейного программирования.
+> ![](http://i.imgur.com/zwgoEBr.png)
+ 
+> given numbers, and not all from the numbers ![](http://i.imgur.com/E3i10jK.png) and not all from ![](http://i.imgur.com/6pb7ebS.png) equel 0;
+![](http://i.imgur.com/M3eOWW6.png) - specified subset from index set {1, 2, ..., n}, are quite suitable for the investigation of many real-world phenomena or to analyze them can be used by the theory and methods of linear programming.
 
-1880->
+> Linear Programming (LP) has a rich arsenal of techniques.
+The main and most effective method of solving linear practical problems of large size is the simplex method.
 
-> Задача оптимального управления заключена в том, чтобы минимизировать или максимизировать функцию:
+> To implement the simplex method on a computer, you must choose a suitable modification of the method to study the influence of errors on the simplex process, organize store information initial and current (in [116, 516, 586, 620], see.).In addition to the simplex method, there are other finite, iterative methods LP (see Ref. [52]).
+In order to better take into account the certain characteristics of transport problems, other methods are used LP (see Ref. [52]).
+To explore the many existing methods PL read about them in the book [586].
+Simplex method is not applicable, if the problem is degenerate. For example, an artificially dreamed up linear programming problem.
+
+# **1880->**
+
+> The optimal control problem is concluded in minimize or maximize the function:
 ![](http://i.imgur.com/paBsisI.png).
-Примеры таких задач:
-1)	Попасть в заданную точку или область космического пространства за минимальное время;
-2)	К заданному моменту времени попасть в заданную область пространства с заданной скоростью (совершить мягкую посадку) и с максимальным весом аппарата или с минимальной затратой энергии;
-3)	Достичь определённой скорости за минимальное время [1, стр. 378];
-4)	Механика полёта летательных аппаратов в космосе и атмосфере;
-5)	Работа электроприводов;
-6)	Работа химических и ядерных реакторов;
-7)	Виброзащита и амортизация;
-8)	Математическая экономика.
+Examples of such tasks:
+1) Get into a given point or region of outer space in minimum time;
+2) For a given moment of time to get in a given region of space at a given speed (make a soft landing) and with a maximum weight of the machine or with a minimum expenditure of energy;
+3) To achieve a certain speed in a minimum of time [1, page 378.]
+4) The mechanics of flight of aircraft in space and atmosphere;
+5) drive operation;
+6) The work of chemical and nuclear reactors;
+7) vibration protection and amortization;
+8) Mathematical Economics.
 
 # **1920->**
 
-> Задача считается повышенной сложности, если выполняется одно из перечисленных условий:
-1)	Нелинейность управляемой системы по фазовым переменным;
-2)	Большая или очень большая размерность задачи;
-Сложные ограничения на управление и так далее.
+> The problem is considered of high complexity, if there is one of the following conditions:
+1) The non-linearity of the control system in the phase variables;
+2) large or very large dimension of the problem;
+3) complex restrictions on the management and so on.
 
 # **2000->**
 
-> Три вида задач:
-1)	Оптимальное управление при наличии фазовых ограничений ко-нечномерных задач минимизации специального вида;
-2)	Определения пути решения проблемы синтеза;
-3)	Сформулировать достаточные условия оптимальности для задач оптимального управления.
-Такая задача оптимального управления может иметь вид:
-![](http://i.imgur.com/chOKo6U.png)
+> Three types of tasks:
+1) Optimal control with phase constraints of finite-dimensional problems of minimization of a special type;
+2) Definitions of ways of solving problem of synthesis;
+3) formulate sufficient optimality conditions for optimal control problems.
+This optimal control problem can be of the form
+
+> ![](http://i.imgur.com/chOKo6U.png)
 
 # **2120->**
 
@@ -236,55 +239,70 @@ Examples application tasks that can be solved by methods of linear programming:
 
 # **2400->**
 
-> Здесь задачу управления можно записать в виде операторного уравнения:
- ![](http://i.imgur.com/VDKjb8k.png)  
-- линейный непрерывный оператор, действующий из гильбертового пространства в гильбертово пространство F, то есть
- ![](http://i.imgur.com/BmzIR6c.png). 
+> Here, the control problem can be written as the operator equation:
+ 
+> ![](http://i.imgur.com/VDKjb8k.png)  
 
-> Описание оператора A содержит информацию о начально-краевой задаче, характеризующей динамическую систему, элемент f связан с начальным и конечным состоянием системы.
-С каждой задачей управления (1) тесно связана двойственная задача наблюдения.
+> - a continuous linear operator acting from a Hilbert space into a Hilbert space F, i.e
 
-> Пусть за системой A ведётся наблюдение и с помощью измерительной аппаратуры определяется элемент
-![](http://i.imgur.com/sf78fPK.png) 
-называемый сигналом. Здесь ![](http://i.imgur.com/LJToCb6.png) - оператор, сопряжённый к A из (1). Предполагается, что элемент ![](http://i.imgur.com/0DlB2Gk.png) мы не можем наблюдать напрямую, и мы желаем по сигналу (2) определить проекцию неизвестного нам элемента c на заданный элемент ![](http://i.imgur.com/DpqzCyP.png), точнее, скалярное произведение ![](http://i.imgur.com/JsaLxON.png). Будем искать такой элемент ![](http://i.imgur.com/C0ezyJn.png), называемый восстанавливающим величину ![](http://i.imgur.com/rSwgyL6.png), чтобы скалярное произведение элемента u на наблюдаемый сигнал g в точности равнялось искомой величине ![](http://i.imgur.com/40Uv2Ek.png), каким бы ни был неизвестный элемент c, порождающий сигнал (2), то есть выполнялось равенство ![](http://i.imgur.com/d2ww2hH.png).
+> ![](http://i.imgur.com/BmzIR6c.png). 
 
-> Сформулированная задача наблюдения (2), (3) называется двойственной к задаче управления.
+> Description of the operator A contains information about the the initial boundary value problem characterizing the dynamic system, the element f is associated with the initial and final state of the system.
+With each control task (1) it is closely related to the dual problem of observation.
+
+> Let behind the system A is carried out the observation and with the help of the instrumentation defined an element
+
+> ![](http://i.imgur.com/sf78fPK.png) 
+called signal. Here ![](http://i.imgur.com/LJToCb6.png) - operator conjugate to A (1). It is assumed that the element ![](http://i.imgur.com/0DlB2Gk.png) we can not observe are directly, and we wish at a signal (2) determine the projection of not known to us element c to a given an element  ![](http://i.imgur.com/DpqzCyP.png), more precisely, the scalar product ![](http://i.imgur.com/JsaLxON.png). We will seek such an element ![](http://i.imgur.com/C0ezyJn.png), is called the restored the magnitude ![](http://i.imgur.com/rSwgyL6.png), so that the scalar product of the element u onto the observed signal g exactly was equal the desired value ![](http://i.imgur.com/40Uv2Ek.png), for any c, the generating a signal (2), ie following equality holds ![](http://i.imgur.com/d2ww2hH.png).
+
+> The formulated problem of observation (2), (3) is called the dual control problem.
 
 # **2440->**
 
 > ![](http://i.imgur.com/OIoArYH.png)
-- ограниченная измеримая функция, почти всюду на отрезке [0, T] удовлетворяющая неравенству
+- bounded measurable function almost everywhere on the interval [0, T] satisfying the inequality
 ![](http://i.imgur.com/ysMeNti.png),  
-Пусть задана точка 
+Given a point 
 ![](http://i.imgur.com/pcob9yp.png). 
 
-> Будем искать такое допустимое управление, что
+> Let us seek an admissible control that the
 ![](http://i.imgur.com/cT5xHls.png) 
-- траектория системы, соответствующая управлению u.
+- trajectory of system which corresponding the management u.
 
 # **2480->**
 
-> Это невозможно без использования методов приближённого решения начально-краевых задач и приближённого вычисления встречающихся интегралов [74, 89, 480, 481, 630-635]. Поэтому исходная задача оптимального управления заменяется на последовательность вспомогательных аппроксимирующих экстремальных задач. Аппроксимация различных классов экстремальных задач [2-4, 111, 114, 120, 129, 140, 141, 152, 153, 170, 184, 303, 339, 340, 360, 362, 363, 402, 461, 462, 464, 467, 501, 502, 504, 593-599, 607, 700, 720].
+> This is impossible without the use of methods of approximate solutions of boundary value problems and approximate calculation of the occurring integrals  [74, 89, 480, 481, 630-635]. Therefore, the initial problem of optimal control is replaced by a sequence of approximating auxiliary extreme problems. Approximation of the various classes of extremum problems [2-4, 111, 114, 120, 129, 140, 141, 152, 153, 170, 184, 303, 339, 340, 360, 362, 363, 402, 461, 462, 464, 467, 501, 502, 504, 593-599, 607, 700, 720].
 
 # **2520->**
 
-> Она так же может относиться к одному из видов задач:
-1)	квадратичная задача оптимального управления [1, c. 710-719]:
-![](http://i.imgur.com/zT9gusd.png)
-2) квадратичная задача с фазовыми ограничениями [1, c. 726-732]:
-![](http://i.imgur.com/IAVrhtx.png)
-3) квадратичная задача с переменной областью управления [1, c. 742-749]: 
-![](http://i.imgur.com/36DKjjW.png)
-4) задача быстродействия [1, c. 750-757]:
-![](http://i.imgur.com/Ax7JGbE.png)
-5) задача об оптимальном нагреве стержня [1, c. 757]:
-![](http://i.imgur.com/zmEnUuG.png)
-6) максиминная задача (возникают в теории игр, теории исследования операций, в вопросах приближения функций, при исследовании влияния погрешности исходных данных на решение задачи минимизации и так далее) [1, c. 775-787, 2-4, 26, 30, 153, 218-220, 310-313, 340, 392, 399, 402, 419, 431, 432, 479, 501, 532, 537, 551-554, 569-571, 594, 595, 650, 687, 689, 720, 754, 755, 801]:
-![](http://i.imgur.com/Q2C325o.png)
+> It can also refer to one of the types of tasks:
+1) quadratic optimal control problem [1, c. 710-719]:
+
+> ![](http://i.imgur.com/zT9gusd.png)
+
+> 2) the quadratic problem with phase constraints [1, c. 726-732]:
+
+> ![](http://i.imgur.com/IAVrhtx.png)
+
+> 3) the quadratic problem with the variable management area [1, c. 742-749]: 
+
+> ![](http://i.imgur.com/36DKjjW.png)
+
+> 4) the problem of fast action [1, c. 750-757]:
+
+> ![](http://i.imgur.com/Ax7JGbE.png)
+
+> 5) problem of optimal heating of the rod [1, c. 757]:
+
+> ![](http://i.imgur.com/zmEnUuG.png)
+
+> 6) maximin problem (there are in game theory, theory of operations research in matters of approximation of functions, the study of the influence of errors of initial data to solve the problem of minimizing, and so on) [1, c. 775-787, 2-4, 26, 30, 153, 218-220, 310-313, 340, 392, 399, 402, 419, 431, 432, 479, 501, 532, 537, 551-554, 569-571, 594, 595, 650, 687, 689, 720, 754, 755, 801]:
+
+> ![](http://i.imgur.com/Q2C325o.png)
 
 # **2560->**
 
-> Приближённое решение задачи, которое соответствует неточным входным данным, может, как угодно сильно отличаться от искомого точного решения при сколь угодно малых погрешностях входных данных.
+> The approximate solution of the problem, which corresponds to inaccurate input data, can an arbitrarily be very different from the desired exact solution for arbitrarily small error in the input data.
 
 # **2600->**
 
