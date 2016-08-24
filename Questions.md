@@ -379,24 +379,24 @@ non-empty.
 
 # **References**
 
-> **1.** 1
+> **1.** Vasilyev F.P. (2002). Optimization methods. Moscow: 'Factorial Press' Publishing House.
 
-> **2.** 116
+> **2.** Dambrauskas A.P. (1879). Simplex Search. Moscow: Energia 1979.
 
-> **3.** 52
+> **3.** Bukhgeim A.L. (1988). Introduction to the theory of inverse problems. Novosibirsk: 'Science'.
 
-> **4.** 586
+> **4.**  Polyak B.T. (1983). Introduction to optimization. Moscow: 'Science'. 
 
-> **5.** 74
+> **5.** Vasilyev F.P., Obradovic D. (1993). Regularized proximal method for minimization problems with inexact initial data. Vychislychislitelnoy Journal of Mathematics and Mathematical Physics, 33(2), pp 179 - 188.
 
-> **6.** 89
+> **6.** Gabasov R.F., Kirillova F.M. (1977 part 1, 2, 1980 part 3). Methods of linear programming. Minsk: BSU Publisher.
 
-> **7.** 480
+> **7.** Marchuk G.I., Shaidurov V.V. (1979). Improving the accuracy of difference schemes. Moscow: 'Science'.
 
-> **8.** 2
+> **8.** Abramov L.M., Kapustin V.F. (1981). Mathematical programming. Leningrad: Publisher LSU.
 
-> **9.** 111
+> **9.** Grossman K., Kaplan A. (1981). Nonlinear Programming with unconstrained optimization. Novosibirsk: 'Science'.
 
-> **10.** 114
+> **10.** Gurman V.I. (1997). The principle of expansion control problems. Moskow: FIZMATLIT.
 
-> **11.** 445
+> **11.** Levin A.M. (1984). The regularization of calculating lower bounds of functionals. Journal of Computational Mathematics and Mathematical Physics, 24, (8), pp. 1123-1128.
